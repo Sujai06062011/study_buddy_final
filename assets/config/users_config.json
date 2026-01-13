@@ -1,0 +1,76 @@
+{
+  "users": [
+    {
+      "id": "user_001",
+      "username": "aishu",
+      "password": "student123",
+      "name": "Aishu",
+      "grade": 6,
+      "role": "student"
+    },
+    {
+      "id": "user_002",
+      "username": "dhanvanth",
+      "password": "student123",
+      "name": "Dhanvanth",
+      "grade": 7,
+      "role": "student"
+    },
+    {
+      "id": "user_003",
+      "username": "vardhini",
+      "password": "student123",
+      "name": "Vardhini",
+      "grade": 8,
+      "role": "student"
+    },
+    {
+      "id": "user_004",
+      "username": "sahana",
+      "password": "student123",
+      "name": "Sahana",
+      "grade": 9,
+      "role": "student"
+    },
+    {
+      "id": "user_005",
+      "username": "sujai",
+      "password": "student123",
+      "name": "Sujai",
+      "grade": 10,
+      "role": "student"
+    },
+    {
+      "id": "user_006",
+      "username": "janani",
+      "password": "student123",
+      "name": "Janani",
+      "grade": 7,
+      "role": "student"
+    },
+    {
+      "id": "user_007",
+      "username": "lachu",
+      "password": "student123",
+      "name": "Lachu",
+      "grade": 7,
+      "role": "student"
+    },
+    {
+      "id": "user_008",
+      "username": "adithi",
+      "password": "student123",
+      "name": "Adithi",
+      "grade": 6,
+      "role": "student"
+    },
+    {
+      "id": "user_009",
+      "username": "vishnu",
+      "password": "student123",
+      "name": "Vishnu",
+      "grade": 9,
+      "role": "student"
+    }
+  ]
+}

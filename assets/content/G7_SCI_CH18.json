@@ -1,0 +1,814 @@
+{
+  "metadata": {
+    "grade": 7,
+    "subject": "Science",
+    "chapter_id": "G7_SCI_CH15",
+    "chapter_name": "Light",
+    "chapter_number": 15,
+    "format_version": "2.0",
+    "output_type": "structured_json"
+  },
+  "sections": {
+    "simple_overview": {
+      "type": "array_of_concepts",
+      "data": [
+        {
+          "title": "Photosynthesis",
+          "explanation": "Photosynthesis is the process by which green plants make their own food using sunlight, carbon dioxide, and water. Chlorophyll in leaves helps capture sunlight. Oxygen is released during this process."
+        },
+        {
+          "title": "Heterotrophic Nutrition",
+          "explanation": "Some plants do not have chlorophyll and cannot make their own food. These plants depend on other plants for nutrition. They are called parasites if they take nutrients from a host plant."
+        },
+        {
+          "title": "Insectivorous Plants",
+          "explanation": "Some plants can trap and digest insects to get nutrients. These plants have special structures like pitchers to catch insects. They are called insectivorous plants."
+        },
+        {
+          "title": "Saprotrophs",
+          "explanation": "Saprotrophs are organisms like mushrooms that get nutrients from dead and decaying matter. They do not have chlorophyll and cannot make food by photosynthesis."
+        },
+        {
+          "title": "Plant Nutrients",
+          "explanation": "Plants need minerals like nitrogen, potassium, and phosphorus from the soil to grow. These nutrients get used up, so farmers add manure and fertilizers to enrich the soil."
+        },
+        {
+          "title": "Nitrogen Fixation",
+          "explanation": "Plants cannot use nitrogen gas from the air directly. Certain bacteria in the soil convert nitrogen gas into forms that plants can absorb and use to make proteins."
+        }
+      ]
+    },
+    "read_mode": {
+      "type": "array_of_sections",
+      "data": [
+        {
+          "heading": "Modes of Nutrition in Plants",
+          "paragraphs": [
+            "Some plants do not have chlorophyll and cannot make their own food. These plants depend on other plants for nutrition.",
+            "Such plants use a mode of nutrition called heterotrophic nutrition. They take ready-made food from other plants."
+          ],
+          "key_points": [
+            "Plants without chlorophyll cannot perform photosynthesis",
+            "They depend on other plants for food",
+            "This mode is called heterotrophic nutrition"
+          ],
+          "example": "Cuscuta, also called Amarbel, is a plant that twines around other plants and takes food from them."
+        },
+        {
+          "heading": "Photosynthesis in Plants",
+          "paragraphs": [
+            "Photosynthesis is the process by which green plants make their food using sunlight, carbon dioxide, and water. Chlorophyll in leaves helps in this process.",
+            "During photosynthesis, plants produce carbohydrates and release oxygen. The carbohydrates are stored as starch in the leaves."
+          ],
+          "key_points": [
+            "Photosynthesis needs sunlight, carbon dioxide, and water",
+            "Chlorophyll is essential for photosynthesis",
+            "Oxygen is released as a byproduct"
+          ],
+          "example": "Algae in ponds are green because they have chlorophyll and make their own food by photosynthesis."
+        },
+        {
+          "heading": "Photosynthesis in Different Leaves",
+          "paragraphs": [
+            "Leaves of different colors like red, brown, or violet also carry out photosynthesis. They have chlorophyll but other pigments hide the green color.",
+            "Photosynthesis happens not only in leaves but also in green stems and branches of some plants."
+          ],
+          "key_points": [
+            "Colored leaves contain chlorophyll beneath other pigments",
+            "Photosynthesis occurs in other green parts of plants",
+            "Desert plants have green stems for photosynthesis"
+          ],
+          "example": "Desert plants have small or spiny leaves but their green stems perform photosynthesis."
+        },
+        {
+          "heading": "Nutrition in Parasitic Plants",
+          "paragraphs": [
+            "Parasitic plants do not make their own food. They grow on other plants called hosts and take nutrients from them.",
+            "These plants harm the host by taking valuable nutrients. They are called parasites because they depend on others for food."
+          ],
+          "key_points": [
+            "Parasitic plants lack chlorophyll",
+            "They depend on host plants for food",
+            "They harm the host by taking nutrients"
+          ],
+          "example": "Cuscuta is a parasitic plant that climbs on other plants and takes food from them."
+        },
+        {
+          "heading": "Insectivorous Plants",
+          "paragraphs": [
+            "Some plants trap and digest insects to get nutrients. These plants are called insectivorous plants.",
+            "They have special structures like pitchers to catch insects. Digestive juices inside the pitcher break down the insects."
+          ],
+          "key_points": [
+            "Insectivorous plants get nutrients from insects",
+            "They have modified leaves to trap insects",
+            "Digestive juices help in breaking down insects"
+          ],
+          "example": "The pitcher plant has a lid and hairs inside to trap insects and digest them for nutrients."
+        },
+        {
+          "heading": "Saprotrophic Nutrition",
+          "paragraphs": [
+            "Some organisms like fungi do not make their own food. They get nutrients by feeding on dead and decaying matter.",
+            "These organisms release digestive juices on dead matter and absorb the nutrients in solution form. This is called saprotrophic nutrition."
+          ],
+          "key_points": [
+            "Fungi lack chlorophyll and cannot photosynthesize",
+            "They feed on dead and decaying matter",
+            "Saprotrophic nutrition involves absorbing nutrients from decomposed matter"
+          ],
+          "example": "Mushrooms growing on rotting wood and fluffy patches on bread are examples of fungi using saprotrophic nutrition."
+        },
+        {
+          "heading": "Synthesis of Food Components",
+          "paragraphs": [
+            "Plants make carbohydrates through photosynthesis. These carbohydrates are used to make other food components like proteins and fats.",
+            "Plants get nitrogen from the soil with the help of bacteria that convert nitrogen gas into usable forms. Nitrogen is needed to make proteins."
+          ],
+          "key_points": [
+            "Carbohydrates are made during photosynthesis",
+            "Proteins and fats are made from carbohydrates and nitrogen",
+            "Soil bacteria help plants get nitrogen"
+          ],
+          "example": "Farmers add nitrogen-rich fertilizers to soil to help plants make proteins and grow better."
+        }
+      ]
+    },
+    "must_know": {
+      "type": "array_of_terms",
+      "data": [
+        {
+          "term": "Photosynthesis",
+          "definition": "The process by which green plants use sunlight, carbon dioxide, and water to make carbohydrates and release oxygen.",
+          "importance": "It is a fundamental concept and often asked in exams."
+        },
+        {
+          "term": "Chlorophyll",
+          "definition": "A green pigment in plants that helps absorb sunlight for photosynthesis.",
+          "importance": "Understanding chlorophyll is essential to explain photosynthesis."
+        },
+        {
+          "term": "Heterotrophic Nutrition",
+          "definition": "The mode of nutrition in which organisms depend on other plants or animals for food because they cannot make their own.",
+          "importance": "This concept explains nutrition in plants without chlorophyll and is important for exams."
+        },
+        {
+          "term": "Parasite",
+          "definition": "A plant or animal that lives on another organism (host) and takes nutrients from it, harming the host.",
+          "importance": "Parasites are a common exam topic related to plant nutrition."
+        },
+        {
+          "term": "Insectivorous Plants",
+          "definition": "Plants that trap and digest insects to obtain nutrients not available in the soil.",
+          "importance": "This unique nutrition mode is often asked in exams."
+        },
+        {
+          "term": "Saprotrophic Nutrition",
+          "definition": "A mode of nutrition where organisms feed on dead and decaying matter by secreting digestive juices and absorbing nutrients.",
+          "importance": "This explains how fungi and some plants get nutrients and is important for exams."
+        },
+        {
+          "term": "Algae",
+          "definition": "Green organisms found in water that contain chlorophyll and can make their own food by photosynthesis.",
+          "importance": "Algae are examples of autotrophic organisms and are frequently mentioned in exams."
+        },
+        {
+          "term": "Host Plant",
+          "definition": "The plant on which a parasite lives and from which it derives nutrients.",
+          "importance": "Understanding the host-parasite relationship is important for exam questions."
+        },
+        {
+          "term": "Rhizobium",
+          "definition": "A bacterium that converts atmospheric nitrogen into a form usable by plants.",
+          "importance": "This is important for understanding how soil nutrients are replenished, a common exam topic."
+        },
+        {
+          "term": "Nutrients in Soil",
+          "definition": "Minerals like nitrogen, potassium, and phosphorus that plants absorb from the soil for growth.",
+          "importance": "Knowing why fertilizers are used is important for exams."
+        },
+        {
+          "term": "Modified Leaves",
+          "definition": "Leaves changed into special structures like pitchers to trap insects in insectivorous plants.",
+          "importance": "This concept helps explain insectivorous plants and is often asked in exams."
+        },
+        {
+          "term": "Starch Test (Iodine Test)",
+          "definition": "A test to check the presence of starch in leaves, indicating photosynthesis has occurred.",
+          "importance": "This practical is commonly included in exam questions."
+        }
+      ]
+    },
+    "good_to_know": {
+      "type": "array_of_insights",
+      "data": [
+        {
+          "title": "Energy Conversion in Photosynthesis",
+          "content": "Photosynthesis converts solar energy into chemical energy stored in carbohydrates. This energy fuels almost all life on Earth, making plants the primary energy source in ecosystems.",
+          "connection": "It highlights why sunlight is crucial for plants and all living organisms."
+        },
+        {
+          "title": "Photosynthesis Beyond Leaves",
+          "content": "Photosynthesis can occur in green stems and branches, especially in plants with reduced or modified leaves. This adaptation helps desert plants conserve water while still producing food.",
+          "connection": "Shows how plants adapt their structure to survive in different environments."
+        },
+        {
+          "title": "Insectivorous Plants’ Dual Nutrition",
+          "content": "Some green plants like pitcher plants trap and digest insects to obtain nutrients missing in poor soils. Despite photosynthesis, they rely on insects for nitrogen and other minerals.",
+          "connection": "Explains why some plants need additional food sources beyond photosynthesis."
+        },
+        {
+          "title": "Parasitic Plants and Nutrient Theft",
+          "content": "Parasitic plants like Cuscuta lack chlorophyll and depend on host plants for food. They attach to hosts and extract water and nutrients, often harming the host plant.",
+          "connection": "Introduces a different mode of nutrition contrasting with photosynthesis."
+        },
+        {
+          "title": "Role of Soil Bacteria in Nitrogen Supply",
+          "content": "Certain soil bacteria convert atmospheric nitrogen into forms plants can absorb. This natural process is essential because plants cannot use nitrogen gas directly from the air.",
+          "connection": "Connects photosynthesis with nutrient cycles necessary for plant growth."
+        },
+        {
+          "title": "Saprotrophs and Decomposition",
+          "content": "Organisms like mushrooms feed on dead organic matter by releasing enzymes that break it down externally. This process recycles nutrients back into the soil, supporting plant life.",
+          "connection": "Shows another form of nutrition important for ecosystem balance."
+        },
+        {
+          "title": "Photosynthesis and Oxygen Production",
+          "content": "During photosynthesis, plants release oxygen as a byproduct. This oxygen is vital for the survival of animals and humans, linking plants directly to life support on Earth.",
+          "connection": "Emphasizes the importance of photosynthesis beyond food production."
+        },
+        {
+          "title": "Pigments Masking Chlorophyll",
+          "content": "Leaves with red, brown, or violet colors also contain chlorophyll, but other pigments hide the green color. These pigments protect leaves from excess light and help in photosynthesis under different conditions.",
+          "connection": "Explains why not all photosynthetic leaves appear green."
+        },
+        {
+          "title": "Starch as Evidence of Photosynthesis",
+          "content": "The presence of starch in leaves indicates that photosynthesis has occurred. Starch is a storage form of carbohydrate made from glucose produced during photosynthesis.",
+          "connection": "Links biochemical changes in leaves to the process of food synthesis."
+        }
+      ]
+    },
+    "pre_requisite": {
+      "type": "array_of_prerequisites",
+      "data": [
+        {
+          "concept": "Cells and Their Structure",
+          "explanation": "All living things are made of tiny units called cells. Each cell has parts like the cell membrane that protects it, cytoplasm which is jelly-like, and a nucleus that controls the cell.",
+          "connection": "Understanding cells helps explain how plants carry out processes like photosynthesis at a small level."
+        },
+        {
+          "concept": "Photosynthesis Basics",
+          "explanation": "Photosynthesis is the process by which green plants use sunlight, water, and carbon dioxide to make their own food. This process also releases oxygen into the air.",
+          "connection": "This concept is key to learning how plants produce food and energy in the chapter."
+        },
+        {
+          "concept": "Plant Parts and Functions",
+          "explanation": "Plants have roots, stems, and leaves. Roots absorb water, stems carry water and nutrients, and leaves make food using sunlight.",
+          "connection": "Knowing plant parts helps understand where and how photosynthesis and nutrition happen."
+        },
+        {
+          "concept": "Basic Nutrients for Plants",
+          "explanation": "Plants need water, sunlight, carbon dioxide, and minerals from the soil to grow and make food. These nutrients help plants stay healthy and produce energy.",
+          "connection": "This explains what plants require to perform photosynthesis and survive."
+        },
+        {
+          "concept": "Types of Nutrition",
+          "explanation": "Nutrition is how living things get food. Some organisms make their own food like plants, while others get food from other sources.",
+          "connection": "This helps understand different ways plants and other organisms get their food."
+        },
+        {
+          "concept": "Role of Chlorophyll",
+          "explanation": "Chlorophyll is a green pigment in plants that captures sunlight. It is essential for plants to make food through photosynthesis.",
+          "connection": "Knowing about chlorophyll explains why green parts of plants can make food."
+        }
+      ]
+    },
+    "industry_insights": {
+      "type": "array_of_applications",
+      "data": [
+        {
+          "field": "Agriculture",
+          "application": "Farmers use knowledge of plant nutrition to grow healthy crops. Understanding photosynthesis helps them provide right conditions for plant growth.",
+          "example_role": "Agricultural scientist"
+        },
+        {
+          "field": "Environmental Science",
+          "application": "Scientists study how plants produce oxygen and food through photosynthesis to understand ecosystems. This helps in protecting forests and green areas.",
+          "example_role": "Environmentalist"
+        },
+        {
+          "field": "Botany",
+          "application": "Botanists study different types of plants and how they make food. They research plant diseases and ways to improve plant health.",
+          "example_role": "Plant biologist"
+        },
+        {
+          "field": "Horticulture",
+          "application": "Horticulturists use knowledge of plant nutrition and photosynthesis to grow flowers, fruits, and vegetables efficiently. They help improve garden and farm yields.",
+          "example_role": "Horticulturist"
+        },
+        {
+          "field": "Soil Science",
+          "application": "Soil scientists study how nutrients like nitrogen are added to soil and how plants absorb them. This helps in making soil fertile for better plant growth.",
+          "example_role": "Soil scientist"
+        }
+      ]
+    },
+    "chips": {
+      "type": "array_of_chips",
+      "items": [
+        {
+          "id": "15_photosynthesis",
+          "title": "Photosynthesis",
+          "preview": "Learn how plants make their own food using sunlight, carbon dioxide, and water.",
+          "explanation": {
+            "paragraphs": [
+              "Photosynthesis is the process by which green plants make their own food using sunlight. They use a green pigment called chlorophyll found in their leaves to capture sunlight. This energy helps them combine carbon dioxide from the air and water from the soil to produce food.",
+              "During photosynthesis, plants produce carbohydrates which store energy and release oxygen into the air. This oxygen is essential for the survival of most living organisms. Without photosynthesis, there would be no food or oxygen, making life on earth impossible.",
+              "Besides leaves, some green stems and branches can also perform photosynthesis. The food made by plants is the base of the food chain, supporting almost all living beings either directly or indirectly."
+            ],
+            "key_points": [
+              "Photosynthesis requires sunlight, chlorophyll, carbon dioxide, and water.",
+              "Plants produce carbohydrates and release oxygen during photosynthesis.",
+              "Chlorophyll captures solar energy to make food in plants.",
+              "Photosynthesis is essential for life on earth because it provides food and oxygen."
+            ]
+          },
+          "ai_enabled": true
+        },
+        {
+          "id": "15_chlorophyll",
+          "title": "Chlorophyll",
+          "preview": "Understand the green pigment in plants that captures sunlight for photosynthesis.",
+          "explanation": {
+            "paragraphs": [
+              "Chlorophyll is a green pigment found in the cells of leaves and other green parts of plants. It helps plants capture sunlight, which is necessary for making food through a process called photosynthesis.",
+              "During photosynthesis, chlorophyll absorbs sunlight and uses its energy to combine carbon dioxide and water to produce carbohydrates, which serve as food for the plant. Oxygen is also released during this process.",
+              "Chlorophyll is essential for life on Earth because it helps plants make food and release oxygen, which supports the survival of almost all living organisms."
+            ],
+            "key_points": [
+              "Chlorophyll gives plants their green color.",
+              "It captures sunlight to help plants make food through photosynthesis.",
+              "Photosynthesis produces carbohydrates and releases oxygen.",
+              "Plants without chlorophyll cannot make their own food."
+            ]
+          },
+          "ai_enabled": true
+        },
+        {
+          "id": "15_plant_cells",
+          "title": "Plant Cells",
+          "preview": "Explore the tiny units called cells that make up plants and their parts like nucleus and cytoplasm.",
+          "explanation": {
+            "paragraphs": [
+              "Plant cells are the basic building blocks of plants. Each plant cell has a cell wall, cell membrane, cytoplasm, and a nucleus. The cell wall gives the plant cell a rigid shape and protects it.",
+              "Plant cells contain chlorophyll, a green pigment found in chloroplasts. Chlorophyll helps plants make their own food through photosynthesis using sunlight, carbon dioxide, and water. This process also releases oxygen into the air.",
+              "Besides chloroplasts, plant cells have large vacuoles that store water and nutrients. These vacuoles help maintain the cell's shape and support the plant structure."
+            ],
+            "key_points": [
+              "Plant cells have a rigid cell wall made of cellulose.",
+              "Chloroplasts in plant cells contain chlorophyll for photosynthesis.",
+              "Plant cells have a large central vacuole for storage and support.",
+              "The nucleus controls the activities of the plant cell."
+            ]
+          },
+          "ai_enabled": true
+        },
+        {
+          "id": "15_oxygen_release",
+          "title": "Oxygen Release",
+          "preview": "Know how oxygen is produced and released during photosynthesis.",
+          "explanation": {
+            "paragraphs": [
+              "Oxygen release is the process where plants give out oxygen into the air. This happens during photosynthesis, when plants use sunlight, carbon dioxide, and water to make food. Oxygen is produced as a by-product and released through tiny openings called stomata on the leaves.",
+              "The oxygen released by plants is essential for the survival of animals and humans because they need oxygen to breathe. Without this process, life on Earth would not be possible. Plants help keep the air clean and provide the oxygen needed by living beings."
+            ],
+            "key_points": [
+              "Oxygen is released during photosynthesis as a by-product.",
+              "Plants release oxygen through stomata in their leaves.",
+              "Oxygen released by plants is vital for animals and humans to breathe.",
+              "Photosynthesis requires sunlight, carbon dioxide, and water to produce oxygen."
+            ]
+          },
+          "ai_enabled": true
+        },
+        {
+          "id": "15_nitrogen_in_plants",
+          "title": "Nitrogen in Plants",
+          "preview": "Discover how plants get nitrogen from the soil with the help of bacteria.",
+          "explanation": {
+            "paragraphs": [
+              "Nitrogen is an important nutrient that plants need to grow and make proteins. Although nitrogen gas is abundant in the air, plants cannot use it directly. They need nitrogen in a form that dissolves in water and can be absorbed by their roots from the soil.",
+              "Certain bacteria in the soil, like Rhizobium, help by converting nitrogen gas from the air into a usable form for plants. Farmers also add nitrogen-rich fertilizers to the soil to help plants get enough nitrogen. This nitrogen helps plants make proteins and other important substances besides carbohydrates.",
+              "After plants are harvested, the nitrogen in the soil decreases, so it is important to add fertilizers or manure to replenish it. Without enough nitrogen, plants cannot grow well or make the proteins they need for healthy development."
+            ],
+            "key_points": [
+              "Plants cannot use nitrogen gas directly from the air.",
+              "Soil bacteria convert nitrogen gas into a form plants can absorb.",
+              "Nitrogen is essential for making proteins in plants.",
+              "Farmers add nitrogen fertilizers to keep soil healthy for plants."
+            ]
+          },
+          "ai_enabled": true
+        },
+        {
+          "id": "15_heterotrophic_nutrition",
+          "title": "Heterotrophic Nutrition",
+          "preview": "Learn about plants that cannot make their own food and depend on other plants.",
+          "explanation": {
+            "paragraphs": [
+              "Heterotrophic nutrition is a way of getting food by organisms that cannot make their own food. These organisms depend on other plants or animals for their nutrition. They take in ready-made food from other living things to survive.",
+              "Some plants like Cuscuta do not have chlorophyll and cannot perform photosynthesis. Such plants take food from other plants and are called parasites. Animals, fungi, and many bacteria also use heterotrophic nutrition to get their energy and nutrients."
+            ],
+            "key_points": [
+              "Heterotrophic organisms cannot make their own food.",
+              "They depend on other plants or animals for nutrition.",
+              "Parasites are plants or animals that take food from a host organism.",
+              "Fungi absorb nutrients from dead or decaying matter using saprotrophic nutrition, a type of heterotrophic nutrition."
+            ]
+          },
+          "ai_enabled": true
+        },
+        {
+          "id": "15_photosynthesis_in_different_plant_parts",
+          "title": "Photosynthesis in Different Plant Parts",
+          "preview": "See how photosynthesis happens not only in leaves but also in green stems and branches.",
+          "explanation": {
+            "paragraphs": [
+              "Photosynthesis mainly happens in the green leaves of plants where chlorophyll captures sunlight to make food. However, photosynthesis can also take place in other green parts like stems and branches if they contain chlorophyll. These parts help the plant produce food especially when leaves are small or absent.",
+              "In some plants like desert plants, leaves are reduced to spines to save water, so their green stems perform photosynthesis. Even leaves that are not green, such as red or brown leaves, can carry out photosynthesis because they still have chlorophyll, but their other pigments hide the green color. This shows that photosynthesis is not limited to just green leaves."
+            ],
+            "key_points": [
+              "Photosynthesis occurs in green leaves, stems, and branches that contain chlorophyll.",
+              "Desert plants use green stems for photosynthesis due to reduced leaves.",
+              "Leaves with colors other than green also perform photosynthesis because they contain chlorophyll.",
+              "Photosynthesis produces carbohydrates and releases oxygen using sunlight, carbon dioxide, and water."
+            ]
+          },
+          "ai_enabled": true
+        },
+        {
+          "id": "15_starch_test",
+          "title": "Starch Test",
+          "preview": "Understand how to test for starch in leaves to check if photosynthesis has occurred.",
+          "explanation": {
+            "paragraphs": [
+              "The starch test is a simple experiment used to check the presence of starch in a leaf or plant part. When a leaf is exposed to sunlight, it makes food through photosynthesis and stores it as starch. The presence of starch shows that photosynthesis has taken place in the leaf.",
+              "To perform the starch test, the leaf is first boiled in water to kill it and then dipped in alcohol to remove the green color or chlorophyll. After this, the leaf is rinsed in warm water and iodine solution is added. If the leaf turns blue-black, it means starch is present.",
+              "This test helps us understand that starch is made in the parts of the plant where photosynthesis occurs. It is an important way to prove that plants prepare their own food using sunlight, water, and carbon dioxide."
+            ],
+            "key_points": [
+              "Starch test detects the presence of starch in leaves.",
+              "Iodine solution turns blue-black in the presence of starch.",
+              "Starch presence indicates photosynthesis has occurred.",
+              "Leaves are boiled and treated with alcohol before adding iodine."
+            ]
+          },
+          "ai_enabled": true
+        }
+      ]
+    },
+    "plus_points": {
+      "type": "array_of_topics",
+      "items": [
+        {
+          "id": "15.1",
+          "title": "Reflection of Light",
+          "content": {
+            "summary": "Reflection of light is the bouncing back of light rays when they strike a smooth surface. It helps us see objects by allowing light to return to our eyes after hitting the object.",
+            "key_facts": [
+              "Light travels in a straight line until it hits a surface.",
+              "When light rays fall on a smooth surface, they reflect at the same angle as they arrive.",
+              "The angle of incidence is equal to the angle of reflection.",
+              "Reflection of light follows the law of reflection.",
+              "Reflection allows us to see objects because light rays enter our eyes after bouncing off them."
+            ],
+            "common_mistake": "Students often think light is absorbed or lost after hitting a surface, but it actually bounces back in reflection."
+          },
+          "ai_enabled": true,
+          "evaluation_ready": true
+        },
+        {
+          "id": "15.2",
+          "title": "Spherical Mirrors",
+          "content": {
+            "summary": "Spherical mirrors are curved mirrors that form part of a sphere. They reflect light to form images, which can be real or virtual depending on the type of mirror and object position.",
+            "key_facts": [
+              "There are two types of spherical mirrors: concave and convex.",
+              "A concave mirror converges light rays and can form real or virtual images.",
+              "A convex mirror diverges light rays and always forms virtual, diminished images.",
+              "The center of the sphere is called the center of curvature and the midpoint of the mirror is the pole.",
+              "The principal axis is the line passing through the pole and the center of curvature."
+            ],
+            "common_mistake": "Students often confuse the image types formed by concave and convex mirrors, thinking convex mirrors can form real images."
+          },
+          "ai_enabled": true,
+          "evaluation_ready": true
+        },
+        {
+          "id": "15.3",
+          "title": "Images Formed by Lenses",
+          "content": {
+            "summary": "Lenses are transparent objects that refract light rays to form images. The image formed by a lens can be real or virtual, depending on the type of lens and the position of the object.",
+            "key_facts": [
+              "A convex lens converges light rays and can form real or virtual images.",
+              "A concave lens diverges light rays and always forms virtual images.",
+              "The nature of the image depends on the position of the object relative to the focal point of the lens.",
+              "Real images formed by lenses are inverted and can be projected on a screen.",
+              "Virtual images formed by lenses are erect and cannot be obtained on a screen."
+            ],
+            "common_mistake": "Students often think that concave lenses can form real images, but concave lenses only form virtual images."
+          },
+          "ai_enabled": true,
+          "evaluation_ready": true
+        },
+        {
+          "id": "15.4",
+          "title": "Sunlight – White or Coloured",
+          "content": {
+            "summary": "Sunlight appears white but is actually made up of many colours combined. When sunlight passes through a prism, it splits into different colours, showing that sunlight is a mixture of various colours. This mixture of colours is called white light.",
+            "key_facts": [
+              "Sunlight is called white light because it contains all the colours of the rainbow combined together.",
+              "When white light passes through a glass prism, it splits into seven different colours called a spectrum.",
+              "The seven colours of the spectrum are red, orange, yellow, green, blue, indigo, and violet.",
+              "The combination of all these colours produces white light, which is why sunlight appears white to our eyes."
+            ],
+            "common_mistake": "Students often think sunlight is only white light and does not contain any colours, but it actually contains all colours mixed together."
+          },
+          "ai_enabled": true,
+          "evaluation_ready": true
+        }
+      ]
+    },
+    "quiz": {
+      "title": "Chapter Quiz",
+      "instructions": "Choose the correct answer for each question.",
+      "time_limit_minutes": 15,
+      "passing_score": 60,
+      "questions": [
+        {
+          "id": 1,
+          "question_text": "What is photosynthesis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Process of making food using sunlight"
+            },
+            {
+              "key": "B",
+              "text": "Process of breathing in animals"
+            },
+            {
+              "key": "C",
+              "text": "Process of water absorption by roots"
+            },
+            {
+              "key": "D",
+              "text": "Process of seed germination"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": "Photosynthesis is the process by which plants prepare food using sunlight, carbon dioxide, and water.",
+          "difficulty": "easy",
+          "concept": "Definition of Photosynthesis"
+        },
+        {
+          "id": 2,
+          "question_text": "Which pigment is essential for photosynthesis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chlorophyll"
+            },
+            {
+              "key": "B",
+              "text": "Carotene"
+            },
+            {
+              "key": "C",
+              "text": "Xanthophyll"
+            },
+            {
+              "key": "D",
+              "text": "Anthocyanin"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": "Chlorophyll is the green pigment in leaves that captures sunlight for photosynthesis.",
+          "difficulty": "easy",
+          "concept": "Role of Chlorophyll"
+        },
+        {
+          "id": 3,
+          "question_text": "Which of the following is NOT required for photosynthesis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Sunlight"
+            },
+            {
+              "key": "B",
+              "text": "Carbon dioxide"
+            },
+            {
+              "key": "C",
+              "text": "Oxygen"
+            },
+            {
+              "key": "D",
+              "text": "Water"
+            }
+          ],
+          "correct_answer": "C",
+          "explanation": "Oxygen is released during photosynthesis, but it is not required as a raw material.",
+          "difficulty": "medium",
+          "concept": "Photosynthesis Requirements"
+        },
+        {
+          "id": 4,
+          "question_text": "What happens to carbohydrates made during photosynthesis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They are converted into starch"
+            },
+            {
+              "key": "B",
+              "text": "They are released as oxygen"
+            },
+            {
+              "key": "C",
+              "text": "They evaporate as water"
+            },
+            {
+              "key": "D",
+              "text": "They turn into chlorophyll"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": "Carbohydrates made during photosynthesis are stored in the plant as starch.",
+          "difficulty": "medium",
+          "concept": "Carbohydrate Conversion"
+        },
+        {
+          "id": 5,
+          "question_text": "Why do desert plants have green stems?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To carry out photosynthesis"
+            },
+            {
+              "key": "B",
+              "text": "To store water"
+            },
+            {
+              "key": "C",
+              "text": "To attract insects"
+            },
+            {
+              "key": "D",
+              "text": "To protect from animals"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": "Desert plants have green stems that perform photosynthesis because their leaves are reduced to spines.",
+          "difficulty": "medium",
+          "concept": "Photosynthesis in Desert Plants"
+        },
+        {
+          "id": 6,
+          "question_text": "How do plants obtain nitrogen needed for making proteins?",
+          "options": [
+            {
+              "key": "A",
+              "text": "From nitrogen-fixing bacteria in soil"
+            },
+            {
+              "key": "B",
+              "text": "Directly from air"
+            },
+            {
+              "key": "C",
+              "text": "From sunlight"
+            },
+            {
+              "key": "D",
+              "text": "From water only"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": "Nitrogen-fixing bacteria convert gaseous nitrogen into forms plants can absorb from the soil.",
+          "difficulty": "hard",
+          "concept": "Nitrogen Source for Plants"
+        },
+        {
+          "id": 7,
+          "question_text": "What type of nutrition do plants without chlorophyll use?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Heterotrophic nutrition"
+            },
+            {
+              "key": "B",
+              "text": "Autotrophic nutrition"
+            },
+            {
+              "key": "C",
+              "text": "Photosynthesis"
+            },
+            {
+              "key": "D",
+              "text": "Parasitic nutrition only"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": "Plants without chlorophyll depend on other plants for food and use heterotrophic nutrition.",
+          "difficulty": "medium",
+          "concept": "Nutrition in Non-green Plants"
+        },
+        {
+          "id": 8,
+          "question_text": "What is a parasite plant?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A plant that takes food from another plant"
+            },
+            {
+              "key": "B",
+              "text": "A plant that makes its own food"
+            },
+            {
+              "key": "C",
+              "text": "A plant that lives in water"
+            },
+            {
+              "key": "D",
+              "text": "A plant that traps insects"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": "A parasite plant depends on a host plant for food and nutrients, harming the host.",
+          "difficulty": "easy",
+          "concept": "Parasitic Plants"
+        },
+        {
+          "id": 9,
+          "question_text": "Why do some leaves appear red, brown, or violet but still perform photosynthesis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Because chlorophyll is present but masked by other pigments"
+            },
+            {
+              "key": "B",
+              "text": "Because they do not have chlorophyll"
+            },
+            {
+              "key": "C",
+              "text": "Because they do not perform photosynthesis"
+            },
+            {
+              "key": "D",
+              "text": "Because they are dead leaves"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": "Other pigments mask the green chlorophyll, but photosynthesis still occurs in these leaves.",
+          "difficulty": "medium",
+          "concept": "Leaf Pigments and Photosynthesis"
+        },
+        {
+          "id": 10,
+          "question_text": "What is the role of stomata in leaves?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Allow exchange of gases like carbon dioxide and oxygen"
+            },
+            {
+              "key": "B",
+              "text": "Absorb water from soil"
+            },
+            {
+              "key": "C",
+              "text": "Store food in leaves"
+            },
+            {
+              "key": "D",
+              "text": "Protect leaves from insects"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": "Stomata are openings that allow gases to enter and leave the leaf during photosynthesis and respiration.",
+          "difficulty": "easy",
+          "concept": "Function of Stomata"
+        }
+      ],
+      "type": "multiple_choice_quiz",
+      "total_questions": 10
+    }
+  }
+}

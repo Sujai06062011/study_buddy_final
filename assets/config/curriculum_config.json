@@ -1,0 +1,355 @@
+{
+  "curriculum": {
+    "grade_6": {
+      "name": "Grade 6",
+      "description": "CBSE (NCERT Syllabus)",
+      "emoji": "🌱",
+      "subjects": [
+        {
+          "id": "science_6",
+          "name": "Science",
+          "emoji": "🔬",
+          "color": "#D1FAE5",
+          "totalChapters": 10,
+          "chapters": [
+            {"number": 1, "title": "Food: Where Does It Come From?"},
+            {"number": 2, "title": "Components of Food"},
+            {"number": 3, "title": "Fibre to Fabric"},
+            {"number": 4, "title": "Sorting Materials into Groups"},
+            {"number": 5, "title": "Separation of Substances"},
+            {"number": 6, "title": "Changes Around Us"},
+            {"number": 7, "title": "Getting to Know Plants"},
+            {"number": 8, "title": "Body Movements"},
+            {"number": 9, "title": "The Living Organisms"},
+            {"number": 10, "title": "Motion and Measurement of Distances"}
+          ]
+        },
+        {
+          "id": "mathematics_6",
+          "name": "Mathematics",
+          "emoji": "📐",
+          "color": "#DBEAFE",
+          "totalChapters": 14,
+          "chapters": [
+            {"number": 1, "title": "Knowing Our Numbers"},
+            {"number": 2, "title": "Whole Numbers"},
+            {"number": 3, "title": "Playing with Numbers"},
+            {"number": 4, "title": "Basic Geometrical Ideas"},
+            {"number": 5, "title": "Understanding Elementary Shapes"},
+            {"number": 6, "title": "Integers"},
+            {"number": 7, "title": "Fractions"},
+            {"number": 8, "title": "Decimals"},
+            {"number": 9, "title": "Data Handling"},
+            {"number": 10, "title": "Mensuration"},
+            {"number": 11, "title": "Algebra"},
+            {"number": 12, "title": "Ratio and Proportion"},
+            {"number": 13, "title": "Symmetry"},
+            {"number": 14, "title": "Practical Geometry"}
+          ]
+        },
+        {
+          "id": "english_6",
+          "name": "English",
+          "emoji": "📖",
+          "color": "#FEF3C7",
+          "totalChapters": 10,
+          "chapters": [
+            {"number": 1, "title": "A Tale of Two Birds"},
+            {"number": 2, "title": "The Friendly Mongoose"},
+            {"number": 3, "title": "The Shepherd's Treasure"},
+            {"number": 4, "title": "The Old-Clock Shop"},
+            {"number": 5, "title": "Tansen"},
+            {"number": 6, "title": "The Monkey and the Crocodile"},
+            {"number": 7, "title": "The Wonder Called Sleep"},
+            {"number": 8, "title": "A Pact with the Sun"},
+            {"number": 9, "title": "What Happened to the Reptiles"},
+            {"number": 10, "title": "A Strange Wrestling Match"}
+          ]
+        },
+        {
+          "id": "social_studies_6",
+          "name": "Social Studies",
+          "emoji": "🌍",
+          "color": "#FCE7F3",
+          "totalChapters": 12,
+          "chapters": [
+            {"number": 1, "title": "What, Where, How and When?"},
+            {"number": 2, "title": "On the Trail of the Earliest People"},
+            {"number": 3, "title": "From Gathering to Growing Food"},
+            {"number": 4, "title": "In the Earliest Cities"},
+            {"number": 5, "title": "What Books and Burials Tell Us"},
+            {"number": 6, "title": "Kingdoms, Kings and an Early Republic"},
+            {"number": 7, "title": "New Questions and Ideas"},
+            {"number": 8, "title": "Ashoka, The Emperor Who Gave Up War"},
+            {"number": 9, "title": "Vital Villages, Thriving Towns"},
+            {"number": 10, "title": "Traders, Kings and Pilgrims"},
+            {"number": 11, "title": "New Empires and Kingdoms"},
+            {"number": 12, "title": "Buildings, Paintings and Books"}
+          ]
+        }
+      ]
+    },
+    "grade_7": {
+      "name": "Grade 7",
+      "description": "CBSE (NCERT Syllabus)",
+      "emoji": "🌱",
+      "subjects": [
+        {
+          "id": "science_7",
+          "name": "Science",
+          "emoji": "🔬",
+          "color": "#D1FAE5",
+          "totalChapters": 18,
+          "chapters": [
+            {"number": 1, "title": "Nutrition in Plants"},
+            {"number": 2, "title": "Nutrition in Animals"},
+            {"number": 3, "title": "Fibre to Fabric"},
+            {"number": 4, "title": "Heat and Temperature"},
+            {"number": 5, "title": "Acids, Bases and Salts"},
+            {"number": 6, "title": "Physical and Chemical Changes"},
+            {"number": 7, "title": "Weather, Climate and Adaptations"},
+            {"number": 8, "title": "Winds, Storms and Cyclones"},
+            {"number": 9, "title": "Soil"},
+            {"number": 10, "title": "Respiration in Organisms"},
+            {"number": 11, "title": "Transportation in Animals and Plants"},
+            {"number": 12, "title": "Reproduction in Plants"},
+            {"number": 13, "title": "Motion and Time"},
+            {"number": 14, "title": "Electric Current and its Effects"},
+            {"number": 15, "title": "Light"},
+            {"number": 16, "title": "Water: A Precious Resource"},
+            {"number": 17, "title": "Forests: Our Lifeline"},
+            {"number": 18, "title": "Wastewater Story"}
+          ]
+        },
+        {
+          "id": "mathematics_7",
+          "name": "Mathematics",
+          "emoji": "📐",
+          "color": "#DBEAFE",
+          "totalChapters": 15,
+          "chapters": [
+            {"number": 1, "title": "Integers"},
+            {"number": 2, "title": "Fractions and Decimals"},
+            {"number": 3, "title": "Data Handling"},
+            {"number": 4, "title": "Simple Equations"},
+            {"number": 5, "title": "Lines and Angles"},
+            {"number": 6, "title": "The Triangle and its Properties"},
+            {"number": 7, "title": "Congruence of Triangles"},
+            {"number": 8, "title": "Comparing Quantities"},
+            {"number": 9, "title": "Rational Numbers"},
+            {"number": 10, "title": "Practical Geometry"},
+            {"number": 11, "title": "Perimeter and Area"},
+            {"number": 12, "title": "Algebraic Expressions"},
+            {"number": 13, "title": "Exponents and Powers"},
+            {"number": 14, "title": "Symmetry"},
+            {"number": 15, "title": "Visualising Solid Shapes"}
+          ]
+        },
+        {
+          "id": "english_7",
+          "name": "English",
+          "emoji": "📖",
+          "color": "#FEF3C7",
+          "totalChapters": 10,
+          "chapters": [
+            {"number": 1, "title": "Three Questions"},
+            {"number": 2, "title": "A Gift of Chappals"},
+            {"number": 3, "title": "Gopal and the Hilsa-Fish"},
+            {"number": 4, "title": "The Ashes That Made Trees Bloom"},
+            {"number": 5, "title": "Quality"},
+            {"number": 6, "title": "Expert Detectives"},
+            {"number": 7, "title": "The Invention of Vita-Wonk"},
+            {"number": 8, "title": "Fire: Friend and Foe"},
+            {"number": 9, "title": "A Bicycle in Good Repair"},
+            {"number": 10, "title": "The Story of Cricket"}
+          ]
+        },
+        {
+          "id": "social_studies_7",
+          "name": "Social Studies",
+          "emoji": "🌍",
+          "color": "#FCE7F3",
+          "totalChapters": 13,
+          "chapters": [
+            {"number": 1, "title": "Tracing Changes Through a Thousand Years"},
+            {"number": 2, "title": "New Kings and Kingdoms"},
+            {"number": 3, "title": "The Delhi Sultans"},
+            {"number": 4, "title": "The Mughal Empire"},
+            {"number": 5, "title": "Rulers and Buildings"},
+            {"number": 6, "title": "Towns, Traders and Craftspersons"},
+            {"number": 7, "title": "Tribes, Nomads and Settled Communities"},
+            {"number": 8, "title": "Devotional Paths to the Divine"},
+            {"number": 9, "title": "The Making of Regional Cultures"},
+            {"number": 10, "title": "Eighteenth-Century Political Formations"},
+            {"number": 11, "title": "Environment"},
+            {"number": 12, "title": "Inside Our Earth"},
+            {"number": 13, "title": "Our Changing Earth"}
+          ]
+        }
+      ]
+    },
+    "grade_8": {
+      "name": "Grade 8",
+      "description": "CBSE (NCERT Syllabus)",
+      "emoji": "🌱",
+      "subjects": [
+        {
+          "id": "science_8",
+          "name": "Science",
+          "emoji": "🔬",
+          "color": "#D1FAE5",
+          "totalChapters": 18,
+          "chapters": [
+            {"number": 1, "title": "Crop Production and Management"},
+            {"number": 2, "title": "Microorganisms: Friend and Foe"},
+            {"number": 3, "title": "Synthetic Fibres and Plastics"},
+            {"number": 4, "title": "Materials: Metals and Non-Metals"},
+            {"number": 5, "title": "Coal and Petroleum"},
+            {"number": 6, "title": "Combustion and Flame"},
+            {"number": 7, "title": "Conservation of Plants and Animals"},
+            {"number": 8, "title": "Cell - Structure and Functions"},
+            {"number": 9, "title": "Reproduction in Animals"},
+            {"number": 10, "title": "Reaching the Age of Adolescence"},
+            {"number": 11, "title": "Force and Pressure"},
+            {"number": 12, "title": "Friction"},
+            {"number": 13, "title": "Sound"},
+            {"number": 14, "title": "Chemical Effects of Electric Current"},
+            {"number": 15, "title": "Some Natural Phenomena"},
+            {"number": 16, "title": "Light"},
+            {"number": 17, "title": "Stars and the Solar System"},
+            {"number": 18, "title": "Pollution of Air and Water"}
+          ]
+        },
+        {
+          "id": "mathematics_8",
+          "name": "Mathematics",
+          "emoji": "📐",
+          "color": "#DBEAFE",
+          "totalChapters": 16,
+          "chapters": [
+            {"number": 1, "title": "Rational Numbers"},
+            {"number": 2, "title": "Linear Equations in One Variable"},
+            {"number": 3, "title": "Understanding Quadrilaterals"},
+            {"number": 4, "title": "Practical Geometry"},
+            {"number": 5, "title": "Data Handling"},
+            {"number": 6, "title": "Squares and Square Roots"},
+            {"number": 7, "title": "Cubes and Cube Roots"},
+            {"number": 8, "title": "Comparing Quantities"},
+            {"number": 9, "title": "Algebraic Expressions and Identities"},
+            {"number": 10, "title": "Visualising Solid Shapes"},
+            {"number": 11, "title": "Mensuration"},
+            {"number": 12, "title": "Exponents and Powers"},
+            {"number": 13, "title": "Direct and Inverse Proportions"},
+            {"number": 14, "title": "Factorisation"},
+            {"number": 15, "title": "Introduction to Graphs"},
+            {"number": 16, "title": "Playing with Numbers"}
+          ]
+        },
+        {
+          "id": "english_8",
+          "name": "English",
+          "emoji": "📖",
+          "color": "#FEF3C7",
+          "totalChapters": 10,
+          "chapters": [
+            {"number": 1, "title": "The Best Christmas Present in the World"},
+            {"number": 2, "title": "The Tsunami"},
+            {"number": 3, "title": "Glimpses of the Past"},
+            {"number": 4, "title": "Bepin Choudhury's Lapse of Memory"},
+            {"number": 5, "title": "The Summit Within"},
+            {"number": 6, "title": "This is Jody's Fawn"},
+            {"number": 7, "title": "A Visit to Cambridge"},
+            {"number": 8, "title": "A Short Monsoon Diary"},
+            {"number": 9, "title": "The Great Stone Face—I"},
+            {"number": 10, "title": "The Great Stone Face—II"}
+          ]
+        },
+        {
+          "id": "social_studies_8",
+          "name": "Social Studies",
+          "emoji": "🌍",
+          "color": "#FCE7F3",
+          "totalChapters": 14,
+          "chapters": [
+            {"number": 1, "title": "How, When and Where"},
+            {"number": 2, "title": "From Trade to Territory"},
+            {"number": 3, "title": "Ruling the Countryside"},
+            {"number": 4, "title": "Tribals, Dikus and the Vision of a Golden Age"},
+            {"number": 5, "title": "When People Rebel"},
+            {"number": 6, "title": "Colonialism and the City"},
+            {"number": 7, "title": "Weavers, Iron Smelters and Factory Owners"},
+            {"number": 8, "title": "Civilising the 'Native', Educating the Nation"},
+            {"number": 9, "title": "Women, Caste and Reform"},
+            {"number": 10, "title": "The Changing World of Visual Arts"},
+            {"number": 11, "title": "The Making of the National Movement: 1870s-1947"},
+            {"number": 12, "title": "India After Independence"},
+            {"number": 13, "title": "Resources"},
+            {"number": 14, "title": "Land, Soil, Water, Natural Vegetation and Wildlife Resources"}
+          ]
+        }
+      ]
+    },
+    "grade_9": {
+      "name": "Grade 9",
+      "description": "CBSE (NCERT Syllabus)",
+      "emoji": "🌱",
+      "subjects": [
+        {
+          "id": "science_9",
+          "name": "Science",
+          "emoji": "🔬",
+          "color": "#D1FAE5",
+          "totalChapters": 14,
+          "chapters": [
+            {"number": 1, "title": "Matter in Our Surroundings"},
+            {"number": 2, "title": "Is Matter Around Us Pure?"},
+            {"number": 3, "title": "Atoms and Molecules"},
+            {"number": 4, "title": "Structure of the Atom"},
+            {"number": 5, "title": "The Fundamental Unit of Life"},
+            {"number": 6, "title": "Tissues"},
+            {"number": 7, "title": "Diversity in Living Organisms"},
+            {"number": 8, "title": "Motion"},
+            {"number": 9, "title": "Force and Laws of Motion"},
+            {"number": 10, "title": "Gravitation"},
+            {"number": 11, "title": "Work and Energy"},
+            {"number": 12, "title": "Sound"},
+            {"number": 13, "title": "Why Do We Fall Ill?"},
+            {"number": 14, "title": "Natural Resources"}
+          ]
+        }
+      ]
+    },
+    "grade_10": {
+      "name": "Grade 10",
+      "description": "CBSE (NCERT Syllabus)",
+      "emoji": "🌱",
+      "subjects": [
+        {
+          "id": "science_10",
+          "name": "Science",
+          "emoji": "🔬",
+          "color": "#D1FAE5",
+          "totalChapters": 16,
+          "chapters": [
+            {"number": 1, "title": "Chemical Reactions and Equations"},
+            {"number": 2, "title": "Acids, Bases and Salts"},
+            {"number": 3, "title": "Metals and Non-metals"},
+            {"number": 4, "title": "Carbon and its Compounds"},
+            {"number": 5, "title": "Life Processes"},
+            {"number": 6, "title": "Control and Coordination"},
+            {"number": 7, "title": "How do Organisms Reproduce"},
+            {"number": 8, "title": "Heredity and Evolution"},
+            {"number": 9, "title": "Light – Reflection and Refraction"},
+            {"number": 10, "title": "The Human Eye and the Colourful World"},
+            {"number": 11, "title": "Electricity"},
+            {"number": 12, "title": "Magnetic Effects of Electric Current"},
+            {"number": 13, "title": "Our Environment"},
+            {"number": 14, "title": "Sources of Energy"},
+            {"number": 15, "title": "Management of Natural Resources"},
+            {"number": 16, "title": "Sustainable Management of Natural Resources"}
+          ]
+        }
+      ]
+    }
+  }
+}

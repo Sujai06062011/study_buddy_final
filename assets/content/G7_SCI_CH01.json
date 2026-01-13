@@ -1,0 +1,823 @@
+{
+  "metadata": {
+    "grade": 7,
+    "subject": "Science",
+    "chapter_id": "G7_SCI_CH01",
+    "chapter_name": "Nutrition in Plants",
+    "chapter_number": 1,
+    "format_version": "2.0",
+    "output_type": "structured_json"
+  },
+  "sections": {
+    "simple_overview": {
+      "type": "array_of_concepts",
+      "data": [
+        {
+          "title": "Sujai - Need for Food",
+          "explanation": "All living organisms need food to live and grow. Food contains nutrients like carbohydrates, proteins, fats, vitamins, and minerals."
+        },
+        {
+          "title": "Autotrophic Nutrition",
+          "explanation": "Plants make their own food using water, carbon dioxide, and minerals. This process is called autotrophic nutrition, and plants are called autotrophs."
+        },
+        {
+          "title": "Heterotrophic Nutrition",
+          "explanation": "Animals and other organisms cannot make their own food. They eat plants or other animals to get their food and are called heterotrophs."
+        },
+        {
+          "title": "Food Factories in Plants",
+          "explanation": "Leaves are the food factories of plants where food is made. All raw materials needed for food making reach the leaves."
+        },
+        {
+          "title": "Raw Materials for Food",
+          "explanation": "Plants get water and minerals from the soil through their roots. Carbon dioxide is taken from the air through tiny holes in the leaves."
+        },
+        {
+          "title": "Photosynthesis Process",
+          "explanation": "Photosynthesis is the process by which plants make food in their leaves using sunlight, water, and carbon dioxide. This process helps plants grow and provide energy."
+        }
+      ]
+    },
+    "read_mode": {
+      "type": "array_of_sections",
+      "data": [
+        {
+          "heading": "Sujai - Introduction to Nutrition in Plants",
+          "paragraphs": [
+            "Food is essential for all living organisms. It contains nutrients like carbohydrates, proteins, fats, vitamins, and minerals.",
+            "Plants can make their own food, but animals and humans cannot. They depend on plants directly or indirectly for food."
+          ],
+          "key_points": [
+            "Food contains important nutrients",
+            "Plants make their own food",
+            "Animals depend on plants for food"
+          ],
+          "example": "Humans eat plants or animals that eat plants to get their food and nutrients."
+        },
+        {
+          "heading": "Modes of Nutrition in Plants",
+          "paragraphs": [
+            "Nutrition is the process of taking food and using it in the body. Plants prepare their own food using simple substances.",
+            "This type of nutrition is called autotrophic nutrition. Plants are autotrophs because they make food themselves.",
+            "Animals cannot make their own food and eat plants or other animals. They have heterotrophic nutrition and are called heterotrophs."
+          ],
+          "key_points": [
+            "Autotrophic nutrition means making food by oneself",
+            "Plants are autotrophs",
+            "Animals are heterotrophs and eat ready-made food"
+          ],
+          "example": "A cow eats grass to get food because it cannot make its own food like plants."
+        },
+        {
+          "heading": "Where Food is Made in Plants",
+          "paragraphs": [
+            "Leaves are the food factories of plants. Food is made mainly in the leaves.",
+            "Raw materials like water, minerals, and carbon dioxide must reach the leaves for food production.",
+            "The plant transports these raw materials from the surroundings to the leaves."
+          ],
+          "key_points": [
+            "Leaves are the main site of food production",
+            "Water and minerals come from the soil",
+            "Carbon dioxide comes from the air"
+          ],
+          "example": "When you see a green leaf, it is working to make food for the plant using sunlight and raw materials."
+        },
+        {
+          "heading": "Photosynthesis: Food Making Process",
+          "paragraphs": [
+            "Photosynthesis is the process by which plants make food in their leaves. It uses sunlight, water, and carbon dioxide.",
+            "Chlorophyll in leaves captures sunlight to help make food. Oxygen is released as a byproduct during this process."
+          ],
+          "key_points": [
+            "Photosynthesis happens in leaves",
+            "Sunlight, water, and carbon dioxide are needed",
+            "Oxygen is released during photosynthesis"
+          ],
+          "example": "When you see bubbles on underwater plants in sunlight, it shows oxygen being released during photosynthesis."
+        },
+        {
+          "heading": "Raw Materials for Photosynthesis",
+          "paragraphs": [
+            "Plants absorb water and minerals from the soil through their roots. These are transported to the leaves.",
+            "Leaves take in carbon dioxide from the air through tiny openings called stomata.",
+            "All these raw materials come together in the leaves to make food."
+          ],
+          "key_points": [
+            "Water and minerals come from soil via roots",
+            "Carbon dioxide enters through stomata in leaves",
+            "Raw materials are transported to leaves for food making"
+          ],
+          "example": "When you water a plant, the roots absorb water which helps the plant make food."
+        },
+        {
+          "heading": "Importance of Nutrition in Plants",
+          "paragraphs": [
+            "Nutrition helps plants grow, repair damaged parts, and carry out life processes. Food provides energy for these activities.",
+            "Without proper nutrition, plants cannot survive or produce fruits and seeds.",
+            "Healthy plants support animals and humans by providing food and oxygen."
+          ],
+          "key_points": [
+            "Nutrition supports growth and repair in plants",
+            "Food provides energy for life processes",
+            "Plants are essential for life on Earth"
+          ],
+          "example": "Farmers ensure plants get enough water and sunlight so they grow well and produce crops."
+        },
+        {
+          "heading": "Summary of Plant Nutrition",
+          "paragraphs": [
+            "Plants make their own food by photosynthesis in leaves using sunlight, water, and carbon dioxide.",
+            "They are autotrophs, while animals are heterotrophs that depend on plants for food.",
+            "Nutrition is vital for all living beings to grow, repair, and live."
+          ],
+          "key_points": [
+            "Plants prepare food by photosynthesis",
+            "Plants are autotrophs; animals are heterotrophs",
+            "Nutrition is necessary for survival"
+          ],
+          "example": "A tree uses sunlight and water to make food and grow, supporting many animals around it."
+        }
+      ]
+    },
+    "must_know": {
+      "type": "array_of_terms",
+      "data": [
+        {
+          "term": "Sujai - Nutrition",
+          "definition": "The mode of taking food by an organism and its utilisation by the body.",
+          "importance": "Basic concept needed to understand how living organisms survive."
+        },
+        {
+          "term": "Nutrients",
+          "definition": "Components of food like carbohydrates, proteins, fats, vitamins, and minerals necessary for the body.",
+          "importance": "Important to know the components that make up food."
+        },
+        {
+          "term": "Autotrophic Nutrition",
+          "definition": "The mode of nutrition in which organisms make their own food from simple substances. Plants are autotrophs.",
+          "importance": "This is a key definition frequently asked in exams."
+        },
+        {
+          "term": "Heterotrophic Nutrition",
+          "definition": "The mode of nutrition in which organisms take in ready-made food prepared by other organisms. Animals are heterotrophs.",
+          "importance": "Important to distinguish between plant and animal nutrition."
+        },
+        {
+          "term": "Photosynthesis",
+          "definition": "The process by which green plants make their own food in the leaves using water, carbon dioxide, and sunlight.",
+          "importance": "Central concept of plant nutrition and often asked in exams."
+        },
+        {
+          "term": "Leaves as Food Factories",
+          "definition": "Leaves are the parts of the plant where food is made through photosynthesis.",
+          "importance": "Important to know the location of food production in plants."
+        },
+        {
+          "term": "Raw Materials for Photosynthesis",
+          "definition": "Water, carbon dioxide, and minerals are the raw materials plants use to make food.",
+          "importance": "Key to understanding the photosynthesis process."
+        },
+        {
+          "term": "Dependence on Plants",
+          "definition": "Animals and humans depend directly or indirectly on plants for food.",
+          "importance": "Important to understand the food chain and ecosystem."
+        },
+        {
+          "term": "Transport of Raw Materials",
+          "definition": "Water and minerals are absorbed from the soil and transported to the leaves for photosynthesis.",
+          "importance": "Important for understanding how plants obtain materials for food making."
+        },
+        {
+          "term": "Energy from Food",
+          "definition": "Nutrients provide energy to living organisms to carry out life processes.",
+          "importance": "Important to know the role of food beyond growth and repair."
+        }
+      ]
+    },
+    "good_to_know": {
+      "type": "array_of_insights",
+      "data": [
+        {
+          "title": "Sujai - Chlorophyll Role in Photosynthesis",
+          "content": "Chlorophyll is a green pigment found in leaves. It captures sunlight energy which is essential for converting carbon dioxide and water into glucose.",
+          "connection": "This explains why leaves are green and why photosynthesis needs sunlight."
+        },
+        {
+          "title": "Stomata and Gas Exchange",
+          "content": "Leaves have tiny pores called stomata that open and close to allow carbon dioxide to enter and oxygen to exit. This gas exchange is crucial for photosynthesis and respiration in plants.",
+          "connection": "Helps understand how raw materials like carbon dioxide reach the food factories in leaves."
+        },
+        {
+          "title": "Xylem and Phloem Functions",
+          "content": "Xylem transports water and minerals from roots to leaves, while phloem carries the food made in leaves to other parts of the plant. This transport system supports growth and energy distribution.",
+          "connection": "Explains how raw materials and food move within the plant."
+        },
+        {
+          "title": "Importance of Sunlight Intensity",
+          "content": "The rate of photosynthesis increases with sunlight intensity up to a certain point. Too little light slows down food production, while too much can damage the leaf cells.",
+          "connection": "Shows the real-world effect of environmental conditions on plant nutrition."
+        },
+        {
+          "title": "Photosynthesis and Oxygen Production",
+          "content": "During photosynthesis, plants release oxygen as a byproduct. This oxygen is essential for the survival of most living organisms on Earth.",
+          "connection": "Links plant nutrition to the global oxygen supply and life support."
+        },
+        {
+          "title": "Autotrophs and Ecosystem Balance",
+          "content": "Autotrophic plants form the base of food chains by producing food that supports herbivores and carnivores. They maintain ecosystem balance by providing energy and oxygen.",
+          "connection": "Highlights the importance of plants beyond their own nutrition."
+        },
+        {
+          "title": "Effect of Water Stress on Photosynthesis",
+          "content": "When plants do not get enough water, stomata close to prevent water loss, reducing carbon dioxide intake. This limits photosynthesis and slows plant growth.",
+          "connection": "Explains how environmental stress affects plant nutrition and survival."
+        },
+        {
+          "title": "Minerals Role in Plant Nutrition",
+          "content": "Minerals like nitrogen, phosphorus, and potassium absorbed from soil are vital for making proteins, DNA, and other molecules. Without minerals, plants cannot grow properly even if they make food.",
+          "connection": "Adds depth to the understanding of raw materials needed for plant nutrition."
+        }
+      ]
+    },
+    "pre_requisite": {
+      "type": "array_of_prerequisites",
+      "data": [
+        {
+          "concept": "Sujai - Parts of a Plant",
+          "explanation": "A plant has three main parts: roots that absorb water from the soil, a stem that supports the plant and carries water and nutrients, and leaves where food is made. Each part works together to keep the plant alive.",
+          "connection": "Knowing these parts helps understand how plants get raw materials and make food."
+        },
+        {
+          "concept": "Basic Needs of Living Things",
+          "explanation": "All living things need food, water, air, and shelter to survive. Food provides energy and materials for growth and repair. Without these needs, living things cannot live or grow.",
+          "connection": "Understanding the needs of living things explains why plants make their own food."
+        },
+        {
+          "concept": "Photosynthesis Simple Idea",
+          "explanation": "Photosynthesis is the process by which green plants use sunlight, water, and air to make their own food. It happens mainly in the leaves where sunlight is captured.",
+          "connection": "This concept is the basis for how plants prepare food in this chapter."
+        },
+        {
+          "concept": "Autotrophs and Heterotrophs",
+          "explanation": "Autotrophs are organisms that make their own food, like plants. Heterotrophs are organisms that cannot make food and must eat plants or animals for energy.",
+          "connection": "This helps explain the difference between plants and animals in how they get food."
+        },
+        {
+          "concept": "Water and Air Importance",
+          "explanation": "Water is absorbed by plant roots and is essential for life. Air contains carbon dioxide, which plants use to make food. Both are important raw materials for plants.",
+          "connection": "Understanding water and air helps explain how plants get materials for making food."
+        },
+        {
+          "concept": "Energy from the Sun",
+          "explanation": "The sun provides energy that plants use to make food. This energy is captured by the green parts of the plant, mainly leaves.",
+          "connection": "Knowing about sunlight energy is key to understanding the food-making process in plants."
+        }
+      ]
+    },
+    "industry_insights": {
+      "type": "array_of_applications",
+      "data": [
+        {
+          "field": "Sujai - Agriculture",
+          "application": "Farmers use knowledge of plant nutrition to grow healthy crops. Understanding photosynthesis helps them provide the right conditions for plant growth.",
+          "example_role": "Agricultural scientist"
+        },
+        {
+          "field": "Environmental Science",
+          "application": "Environmental scientists study how plants produce oxygen and food, which supports life on Earth. They use this knowledge to protect natural habitats and promote green spaces.",
+          "example_role": "Environmental researcher"
+        },
+        {
+          "field": "Botany",
+          "application": "Botanists study how plants make food and grow. They explore plant nutrition to discover new ways to improve plant health and increase food production.",
+          "example_role": "Plant biologist"
+        },
+        {
+          "field": "Horticulture",
+          "application": "Horticulturists apply plant nutrition concepts to grow fruits, vegetables, and flowers. They manage soil and water to ensure plants get the nutrients they need.",
+          "example_role": "Horticulturist"
+        },
+        {
+          "field": "Education",
+          "application": "Teachers explain plant nutrition and photosynthesis to students to help them understand how plants live and grow. This knowledge encourages interest in science and nature.",
+          "example_role": "Science teacher"
+        }
+      ]
+    },
+    "chips": {
+      "type": "array_of_chips",
+      "items": [
+        {
+          "id": "1_nutrition",
+          "title": "Sujai - Nutrition",
+          "preview": "Understand why all living things need food to grow and stay healthy.",
+          "explanation": {
+            "paragraphs": [
+              "Nutrition is the process by which living organisms take in food and use it to grow, repair their bodies, and get energy. Food contains important substances called nutrients like carbohydrates, proteins, fats, vitamins, and minerals that are necessary for life.",
+              "Plants make their own food using water, carbon dioxide, and sunlight in a process called photosynthesis. This type of nutrition is called autotrophic nutrition because plants produce their own nourishment.",
+              "Animals and humans cannot make their own food, so they depend on plants or other animals for nutrition. This is called heterotrophic nutrition because they rely on others for food."
+            ],
+            "key_points": [
+              "Nutrition is the way organisms take in and use food for energy and growth.",
+              "Plants prepare their own food through photosynthesis using sunlight, water, and carbon dioxide.",
+              "Animals and humans get their food from plants or other animals.",
+              "Nutrients include carbohydrates, proteins, fats, vitamins, and minerals."
+            ]
+          },
+          "ai_enabled": true
+        },
+        {
+          "id": "1_autotrophs",
+          "title": "Autotrophs",
+          "preview": "Discover how plants make their own food from simple materials.",
+          "explanation": {
+            "paragraphs": [
+              "Autotrophs are living organisms that can make their own food using simple substances like water, carbon dioxide, and minerals. They do not need to eat other organisms for food. Plants are the most common examples of autotrophs.",
+              "The process by which autotrophs make food is called photosynthesis. This happens mainly in the leaves of plants, which act like food factories. During photosynthesis, plants use sunlight to convert carbon dioxide and water into food and oxygen.",
+              "Animals and humans cannot make their own food and depend on autotrophs either directly or indirectly for nutrition. Organisms that cannot make their own food and rely on others are called heterotrophs."
+            ],
+            "key_points": [
+              "Autotrophs make their own food from simple substances.",
+              "Photosynthesis is the process used by autotrophs to prepare food.",
+              "Leaves are the main site of food production in plants.",
+              "Animals and humans depend on autotrophs for food."
+            ]
+          },
+          "ai_enabled": true
+        },
+        {
+          "id": "1_heterotrophs",
+          "title": "Heterotrophs",
+          "preview": "Learn about animals and organisms that depend on others for food.",
+          "explanation": {
+            "paragraphs": [
+              "Heterotrophs are living organisms that cannot make their own food. They depend on other plants or animals for their nutrition. This means they eat ready-made food to get energy and nutrients.",
+              "Animals, including humans, are examples of heterotrophs because they obtain food by eating plants or other animals. Unlike plants, heterotrophs do not have the ability to prepare food by themselves.",
+              "The term heterotroph comes from two words: 'heteros' meaning other, and 'troph' meaning nourishment. So, heterotrophs get their food from other sources rather than making it themselves."
+            ],
+            "key_points": [
+              "Heterotrophs cannot prepare their own food.",
+              "They depend on plants or animals for nutrition.",
+              "Animals and humans are examples of heterotrophs.",
+              "The word heterotroph means 'other nourishment'."
+            ]
+          },
+          "ai_enabled": true
+        },
+        {
+          "id": "1_photosynthesis",
+          "title": "Photosynthesis",
+          "preview": "Explore the process plants use to make food in their leaves.",
+          "explanation": {
+            "paragraphs": [
+              "Photosynthesis is the process by which green plants make their own food. It happens mainly in the leaves, which act as food factories for the plant. The plant uses sunlight, water, and carbon dioxide to prepare food.",
+              "During photosynthesis, plants take water from the soil through their roots and carbon dioxide from the air through tiny openings in the leaves. Using sunlight as energy, they convert these raw materials into food and release oxygen as a byproduct.",
+              "This process is very important because it provides food for the plant and oxygen for all living beings. Plants are called autotrophs because they make their own food, unlike animals which depend on plants or other animals for food."
+            ],
+            "key_points": [
+              "Photosynthesis occurs mainly in the leaves of plants.",
+              "Plants use sunlight, water, and carbon dioxide to make food.",
+              "Oxygen is released as a byproduct of photosynthesis.",
+              "Plants are autotrophs because they prepare their own food."
+            ]
+          },
+          "ai_enabled": true
+        },
+        {
+          "id": "1_raw_materials",
+          "title": "Raw Materials",
+          "preview": "Find out what plants need from their surroundings to make food.",
+          "explanation": {
+            "paragraphs": [
+              "Raw materials are the basic substances that plants need to make their own food. These include water, carbon dioxide, and minerals which plants get from their surroundings. Plants use these raw materials in a process called photosynthesis to produce food in their leaves.",
+              "Leaves act as food factories where the raw materials are combined using sunlight to make food for the plant. Water and minerals are absorbed by the roots and transported to the leaves. Carbon dioxide is taken from the air through tiny openings in the leaves."
+            ],
+            "key_points": [
+              "Raw materials for plants include water, carbon dioxide, and minerals.",
+              "Plants use raw materials to make food through photosynthesis.",
+              "Leaves are the main site where food is made in plants.",
+              "Water and minerals are absorbed by roots and moved to the leaves."
+            ]
+          },
+          "ai_enabled": true
+        },
+        {
+          "id": "1_food_factories",
+          "title": "Food Factories",
+          "preview": "Know why leaves are called the food factories of plants.",
+          "explanation": {
+            "paragraphs": [
+              "Food factories in plants are the leaves where food is made. Leaves use sunlight, water, and carbon dioxide to prepare food through a process called photosynthesis.",
+              "Water and minerals are absorbed by the roots from the soil and transported to the leaves. Carbon dioxide enters the leaves from the air through tiny openings called stomata.",
+              "The food made in the leaves is used by the plant for growth and energy. Leaves are the main site for food production, not all parts of the plant can make food."
+            ],
+            "key_points": [
+              "Leaves are called the food factories of plants.",
+              "Plants make their own food using sunlight, water, and carbon dioxide.",
+              "Water and minerals are transported from roots to leaves.",
+              "Carbon dioxide enters leaves through stomata."
+            ]
+          },
+          "ai_enabled": true
+        },
+        {
+          "id": "1_transport_in_plants",
+          "title": "Transport in Plants",
+          "preview": "See how water and minerals move inside plants to help make food.",
+          "explanation": {
+            "paragraphs": [
+              "Transport in plants is the process by which water, minerals, and food move from one part of the plant to another. Water and minerals are absorbed by the roots from the soil and transported upwards to the leaves through special tubes called xylem. The leaves use these materials along with carbon dioxide to make food by photosynthesis.",
+              "After food is made in the leaves, it needs to be transported to other parts of the plant like stems, roots, and growing areas. This food, mainly in the form of sugar, moves through another set of tubes called phloem. Transport helps the plant grow, repair itself, and carry out life processes by distributing nutrients and water where needed."
+            ],
+            "key_points": [
+              "Xylem transports water and minerals from roots to leaves.",
+              "Phloem transports food from leaves to other parts of the plant.",
+              "Leaves are the food factories of plants where photosynthesis occurs.",
+              "Transport is essential for plant growth and survival."
+            ]
+          },
+          "ai_enabled": true
+        },
+        {
+          "id": "1_nutrients",
+          "title": "Nutrients",
+          "preview": "Learn about the essential components of food that help living things grow.",
+          "explanation": {
+            "paragraphs": [
+              "Nutrients are the components of food that living organisms need to grow, repair their bodies, and get energy. These include carbohydrates, proteins, fats, vitamins, and minerals. All living things require nutrients to carry out their life processes.",
+              "Plants can make their own food using water, carbon dioxide, and minerals from their surroundings. This process is called autotrophic nutrition. Animals and humans cannot make their own food and depend on plants or other animals for nutrients.",
+              "The nutrients help organisms build their bodies and provide energy for activities. Nutrition means taking in food and using it in the body. Plants prepare food mainly in their leaves through a process called photosynthesis."
+            ],
+            "key_points": [
+              "Nutrients are essential for growth, repair, and energy in living organisms.",
+              "Plants make their own food using simple substances and are called autotrophs.",
+              "Animals depend on plants or other animals for nutrients and are called heterotrophs.",
+              "Photosynthesis is the process by which plants prepare food in their leaves."
+            ]
+          },
+          "ai_enabled": true
+        }
+      ]
+    },
+    "plus_points": {
+      "type": "array_of_topics",
+      "items": [
+        {
+          "id": "1.1",
+          "title": "Mode of Nutrition in Plants",
+          "content": {
+            "summary": "Plants prepare their own food using water, carbon dioxide, and sunlight. This process is called autotrophic nutrition and mainly occurs in the leaves of the plant.",
+            "key_facts": [
+              "Nutrition is the process of taking food and using it by an organism.",
+              "Autotrophic nutrition means organisms make their own food from simple substances.",
+              "Plants are autotrophs because they prepare their own food using water, carbon dioxide, and minerals.",
+              "Leaves are the food factories of plants where photosynthesis takes place.",
+              "Animals and other organisms that cannot make their own food are called heterotrophs."
+            ],
+            "common_mistake": "Many students think all parts of a plant make food, but only green parts containing chlorophyll can perform photosynthesis."
+          },
+          "ai_enabled": true,
+          "evaluation_ready": true
+        },
+        {
+          "id": "1.2",
+          "title": "Photosynthesis – Food Making Process in Plants",
+          "content": {
+            "summary": "Photosynthesis is the process by which plants make their own food. It takes place mainly in the leaves, which act as food factories by using water, carbon dioxide, and sunlight.",
+            "key_facts": [
+              "Leaves are the main food factories of plants where photosynthesis occurs.",
+              "Plants use water, carbon dioxide, and sunlight to prepare their food during photosynthesis.",
+              "The raw materials needed for photosynthesis are absorbed from the surroundings and transported to the leaves.",
+              "Plants are called autotrophs because they make their own food using simple substances.",
+              "Animals and humans depend directly or indirectly on plants for food."
+            ],
+            "common_mistake": "Students often think that all parts of a plant can make food, but only the green parts containing chlorophyll can perform photosynthesis."
+          },
+          "ai_enabled": true,
+          "evaluation_ready": true
+        },
+        {
+          "id": "1.3",
+          "title": "Other Modes of Nutrition in Plants",
+          "content": {
+            "summary": "Other modes of nutrition in plants refer to ways plants obtain food without making it themselves. Some plants depend on other organisms or absorb nutrients from their environment. These modes differ from autotrophic nutrition where plants prepare their own food by photosynthesis.",
+            "key_facts": [
+              "Some plants are heterotrophic and cannot make their own food.",
+              "Parasitic plants obtain food from other living plants by attaching to them.",
+              "Insectivorous plants trap and digest insects to get nutrients.",
+              "Symbiotic plants get nutrients through a mutual relationship with fungi or bacteria.",
+              "Saprophytic plants absorb nutrients from dead and decaying organic matter."
+            ],
+            "common_mistake": "Students often think all plants make their own food, but some plants depend on other organisms or organic matter for nutrition."
+          },
+          "ai_enabled": true,
+          "evaluation_ready": true
+        },
+        {
+          "id": "1.4",
+          "title": "Saprotrophs",
+          "content": {
+            "summary": "Saprotrophs are organisms that obtain their nutrition by feeding on dead and decaying organic matter. They release enzymes to break down complex substances into simpler forms which they then absorb. This mode of nutrition helps in the decomposition and recycling of nutrients in the environment.",
+            "key_facts": [
+              "Saprotrophs feed on dead and decaying organic material.",
+              "They secrete digestive enzymes outside their bodies to break down complex substances.",
+              "The simpler substances produced are absorbed by saprotrophs for nutrition.",
+              "Saprotrophs play an important role in nutrient recycling in ecosystems.",
+              "They are different from parasites because they do not feed on living hosts."
+            ],
+            "common_mistake": "Students often confuse saprotrophs with parasites, thinking both feed on living organisms, but saprotrophs feed only on dead matter."
+          },
+          "ai_enabled": true,
+          "evaluation_ready": true
+        },
+        {
+          "id": "1.5",
+          "title": "How Nutrients are Replenished in the Soil",
+          "content": {
+            "summary": "Nutrients in the soil are replenished through natural processes and human activities. These processes ensure that plants receive essential minerals and elements needed for growth. Soil nutrients are continuously cycled to maintain soil fertility.",
+            "key_facts": [
+              "Decomposition of dead plants and animals releases nutrients back into the soil.",
+              "Nitrogen-fixing bacteria convert atmospheric nitrogen into forms usable by plants.",
+              "Weathering of rocks adds minerals to the soil over time.",
+              "Adding organic matter like compost improves soil nutrient content.",
+              "Crop rotation and use of fertilizers help maintain and restore soil nutrients."
+            ],
+            "common_mistake": "Students often think that once soil nutrients are used, they cannot be restored, but natural processes and farming practices replenish them continuously."
+          },
+          "ai_enabled": true,
+          "evaluation_ready": true
+        }
+      ]
+    },
+    "quiz": {
+      "title": "Chapter Quiz",
+      "instructions": "Choose the correct answer for each question.",
+      "time_limit_minutes": 15,
+      "passing_score": 60,
+      "questions": [
+        {
+          "id": 1,
+          "question_text": "Sujai - What are nutrients?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Components of food necessary for the body"
+            },
+            {
+              "key": "B",
+              "text": "Only carbohydrates in food"
+            },
+            {
+              "key": "C",
+              "text": "Water and air only"
+            },
+            {
+              "key": "D",
+              "text": "Vitamins only"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": "Nutrients include carbohydrates, proteins, fats, vitamins, and minerals necessary for the body.",
+          "difficulty": "easy",
+          "concept": "Definition of Nutrients"
+        },
+        {
+          "id": 2,
+          "question_text": "Which organisms can make their own food?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Animals"
+            },
+            {
+              "key": "B",
+              "text": "Plants"
+            },
+            {
+              "key": "C",
+              "text": "Fungi"
+            },
+            {
+              "key": "D",
+              "text": "Humans"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": "Plants can prepare their own food using water, carbon dioxide, and minerals.",
+          "difficulty": "easy",
+          "concept": "Autotrophic Nutrition"
+        },
+        {
+          "id": 3,
+          "question_text": "What is autotrophic nutrition?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Organisms making food themselves from simple substances"
+            },
+            {
+              "key": "B",
+              "text": "Organisms eating other organisms"
+            },
+            {
+              "key": "C",
+              "text": "Organisms drinking water only"
+            },
+            {
+              "key": "D",
+              "text": "Organisms living without food"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": "Autotrophic nutrition means making food by using simple raw materials like water and carbon dioxide.",
+          "difficulty": "medium",
+          "concept": "Mode of Nutrition"
+        },
+        {
+          "id": 4,
+          "question_text": "What do we call organisms that depend on others for food?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Autotrophs"
+            },
+            {
+              "key": "B",
+              "text": "Heterotrophs"
+            },
+            {
+              "key": "C",
+              "text": "Producers"
+            },
+            {
+              "key": "D",
+              "text": "Photosynthesizers"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": "Heterotrophs are organisms that take in ready-made food prepared by plants or other organisms.",
+          "difficulty": "medium",
+          "concept": "Heterotrophic Nutrition"
+        },
+        {
+          "id": 5,
+          "question_text": "Where in the plant does food synthesis mainly occur?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Roots"
+            },
+            {
+              "key": "B",
+              "text": "Stem"
+            },
+            {
+              "key": "C",
+              "text": "Leaves"
+            },
+            {
+              "key": "D",
+              "text": "Flowers"
+            }
+          ],
+          "correct_answer": "C",
+          "explanation": "Leaves are the food factories of plants where photosynthesis takes place.",
+          "difficulty": "easy",
+          "concept": "Photosynthesis Location"
+        },
+        {
+          "id": 6,
+          "question_text": "Which raw materials do plants use to make their food?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Water, carbon dioxide, and minerals"
+            },
+            {
+              "key": "B",
+              "text": "Oxygen and glucose"
+            },
+            {
+              "key": "C",
+              "text": "Proteins and fats"
+            },
+            {
+              "key": "D",
+              "text": "Soil and sunlight"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": "Plants use water, carbon dioxide, and minerals from their surroundings to prepare food.",
+          "difficulty": "medium",
+          "concept": "Raw Materials for Photosynthesis"
+        },
+        {
+          "id": 7,
+          "question_text": "Why do animals depend on plants for food?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Because animals can make their own food"
+            },
+            {
+              "key": "B",
+              "text": "Because animals eat plants or animals that eat plants"
+            },
+            {
+              "key": "C",
+              "text": "Because plants eat animals"
+            },
+            {
+              "key": "D",
+              "text": "Because animals do photosynthesis"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": "Animals depend on plants directly or indirectly for food as they cannot make food themselves.",
+          "difficulty": "easy",
+          "concept": "Dependency on Plants"
+        },
+        {
+          "id": 8,
+          "question_text": "What is the meaning of the word 'autotroph'?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Other nourishment"
+            },
+            {
+              "key": "B",
+              "text": "Self nourishment"
+            },
+            {
+              "key": "C",
+              "text": "No nourishment"
+            },
+            {
+              "key": "D",
+              "text": "Animal nourishment"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": "Auto means self and trophos means nourishment; autotrophs make their own food.",
+          "difficulty": "medium",
+          "concept": "Etymology of Autotroph"
+        },
+        {
+          "id": 9,
+          "question_text": "Which of the following is NOT a component of food mentioned in the chapter?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Carbohydrates"
+            },
+            {
+              "key": "B",
+              "text": "Proteins"
+            },
+            {
+              "key": "C",
+              "text": "Minerals"
+            },
+            {
+              "key": "D",
+              "text": "Plastic"
+            }
+          ],
+          "correct_answer": "D",
+          "explanation": "Plastic is not a component of food; carbohydrates, proteins, and minerals are nutrients.",
+          "difficulty": "easy",
+          "concept": "Components of Food"
+        },
+        {
+          "id": 10,
+          "question_text": "What is the main function of nutrients in living organisms?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To build bodies, grow, repair, and provide energy"
+            },
+            {
+              "key": "B",
+              "text": "To make plants grow only"
+            },
+            {
+              "key": "C",
+              "text": "To help animals sleep"
+            },
+            {
+              "key": "D",
+              "text": "To make water"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": "Nutrients help organisms build their bodies, grow, repair damage, and provide energy for life processes.",
+          "difficulty": "medium",
+          "concept": "Role of Nutrients"
+        }
+      ],
+      "type": "multiple_choice_quiz",
+      "total_questions": 10
+    }
+  }
+}

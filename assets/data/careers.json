@@ -1,0 +1,959 @@
+{
+  "mbbs": {
+    "id": "mbbs",
+    "title": "MBBS Doctor",
+    "icon": "🩺",
+    "subtitle": "Your Journey to Becoming a Doctor",
+    "color": "#FF6B6B",
+    "steps": [
+      {
+        "id": "current",
+        "title": "YOU ARE HERE 📍",
+        "icon": "📍",
+        "color": "#3E68FF",
+        "bgColor": "#E8F0FF",
+        "data": {
+          "description": "Perfect time to start your medical journey! Focus on building strong foundations in science."
+        }
+      },
+      {
+        "id": "preparation",
+        "title": "PREPARATION PHASE",
+        "icon": "🎯",
+        "color": "#FFB800",
+        "bgColor": "#FFF9E6",
+        "data": {
+          "duration": "Grades 7-12 • 6 years",
+          "subjects": [
+            { "name": "Biology", "importance": 3 },
+            { "name": "Chemistry", "importance": 3 },
+            { "name": "Physics", "importance": 3 },
+            { "name": "English", "importance": 2 }
+          ]
+        }
+      },
+      {
+        "id": "exams",
+        "title": "ENTRANCE EXAMS",
+        "icon": "📝",
+        "color": "#FF6B6B",
+        "bgColor": "#FFE8E8",
+        "data": {
+          "duration": "After Grade 12",
+          "exams": [
+            {
+              "name": "NEET",
+              "fullName": "National Eligibility cum Entrance Test",
+              "totalMarks": "720 marks",
+              "requiredScore": "600+ (General)",
+              "duration": "3 hours",
+              "subjects": "PCB + English"
+            }
+          ]
+        }
+      },
+      {
+        "id": "colleges",
+        "title": "TOP MEDICAL COLLEGES",
+        "icon": "🏛️",
+        "color": "#9C27B0",
+        "bgColor": "#F3E5F5",
+        "data": {
+          "colleges": [
+            { "name": "AIIMS New Delhi", "fees": "Free (Govt)", "rank": 1 },
+            { "name": "CMC Vellore", "fees": "₹60,000/year", "rank": 2 },
+            { "name": "JIPMER Puducherry", "fees": "Free (Govt)", "rank": 3 },
+            { "name": "MAMC Delhi", "fees": "₹5,500/year", "rank": 4 },
+            { "name": "KGMU Lucknow", "fees": "₹31,000/year", "rank": 5 }
+          ]
+        }
+      },
+      {
+        "id": "education",
+        "title": "MEDICAL EDUCATION",
+        "icon": "🎓",
+        "color": "#00C2A8",
+        "bgColor": "#E8FCF1",
+        "data": {
+          "duration": "5.5 years (MBBS)",
+          "education": {
+            "duration": "5.5 years (MBBS)",
+            "courseDuration": "4.5 years",
+            "internship": "1 year",
+            "totalCost": "₹3-50 lakhs",
+            "costNote": "(Government vs Private colleges)",
+            "specialization": [
+              { "name": "MD/MS", "duration": "3 years" },
+              { "name": "Super Specialty", "duration": "3 years" }
+            ]
+          }
+        }
+      },
+      {
+        "id": "career",
+        "title": "CAREER OPPORTUNITIES",
+        "icon": "💼",
+        "color": "#4CAF50",
+        "bgColor": "#E8F5E9",
+        "data": {
+          "opportunities": [
+            { "role": "Government Doctor", "icon": "🏥", "salary": "₹8-15 LPA" },
+            { "role": "Private Hospital Doctor", "icon": "🏥", "salary": "₹12-50 LPA" },
+            { "role": "Specialist Doctor", "icon": "👨‍⚕️", "salary": "₹20 LPA - 2 Cr+" },
+            { "role": "Medical Research", "icon": "🔬", "salary": "₹10-40 LPA" },
+            { "role": "Medical Professor", "icon": "👨‍🏫", "salary": "₹12-35 LPA" },
+            { "role": "Own Clinic/Hospital", "icon": "🏢", "salary": "₹50 LPA - 5 Cr+" }
+          ]
+        }
+      },
+      {
+        "id": "abroad",
+        "title": "ABROAD OPPORTUNITIES",
+        "icon": "🌍",
+        "color": "#2196F3",
+        "bgColor": "#E3F2FD",
+        "data": {
+          "abroad": [
+            { "country": "USA", "flag": "🇺🇸", "exam": "USMLE Exam", "salary": "$200k-500k/year" },
+            { "country": "UK", "flag": "🇬🇧", "exam": "PLAB Exam", "salary": "£40k-120k/year" },
+            { "country": "Australia", "flag": "🇦🇺", "exam": "AMC Exam", "salary": "AU$80k-300k/year" },
+            { "country": "Canada", "flag": "🇨🇦", "exam": "MCCQE Exam", "salary": "CA$100k-400k/year" },
+            { "country": "Germany", "flag": "🇩🇪", "exam": "FSP Exam", "salary": "€60k-200k/year" }
+          ]
+        }
+      },
+      {
+        "id": "dream",
+        "title": "🎯 YOUR DREAM ACHIEVED! 🎉",
+        "icon": "🎉",
+        "color": "#FFD700",
+        "bgColor": "#FFF9E6",
+        "data": {
+          "dreamIcon": "🩺",
+          "dreamTitle": "Dr. Dhanvanth",
+          "dreamSubtitle": "Saving Lives Daily ❤️",
+          "dreamQuote": "The journey of a thousand miles begins with a single step. Your step starts today!"
+        }
+      }
+    ]
+  },
+  "engineering": {
+    "id": "engineering",
+    "title": "Engineering",
+    "icon": "👨‍💻",
+    "subtitle": "Your Journey to Becoming an Engineer",
+    "color": "#3E68FF",
+    "steps": [
+      {
+        "id": "current",
+        "title": "YOU ARE HERE 📍",
+        "icon": "📍",
+        "color": "#3E68FF",
+        "bgColor": "#E8F0FF",
+        "data": {
+          "description": "Great choice! Engineering opens doors to innovation and technology. Build strong Math and Science skills."
+        }
+      },
+      {
+        "id": "preparation",
+        "title": "PREPARATION PHASE",
+        "icon": "🎯",
+        "color": "#FFB800",
+        "bgColor": "#FFF9E6",
+        "data": {
+          "duration": "Grades 7-12 • 6 years",
+          "subjects": [
+            { "name": "Mathematics", "importance": 3 },
+            { "name": "Physics", "importance": 3 },
+            { "name": "Chemistry", "importance": 3 },
+            { "name": "Computer Science", "importance": 2 }
+          ]
+        }
+      },
+      {
+        "id": "exams",
+        "title": "ENTRANCE EXAMS",
+        "icon": "📝",
+        "color": "#FF6B6B",
+        "bgColor": "#FFE8E8",
+        "data": {
+          "duration": "After Grade 12",
+          "exams": [
+            {
+              "name": "JEE Main",
+              "fullName": "Joint Entrance Examination Main",
+              "totalMarks": "300 marks",
+              "requiredScore": "90+ percentile",
+              "duration": "3 hours",
+              "subjects": "PCM"
+            },
+            {
+              "name": "JEE Advanced",
+              "fullName": "For IIT admission",
+              "totalMarks": "306 marks",
+              "requiredScore": "Top 2.5 lakh",
+              "duration": "6 hours (2 papers)",
+              "subjects": "PCM"
+            }
+          ]
+        }
+      },
+      {
+        "id": "colleges",
+        "title": "TOP ENGINEERING COLLEGES",
+        "icon": "🏛️",
+        "color": "#9C27B0",
+        "bgColor": "#F3E5F5",
+        "data": {
+          "colleges": [
+            { "name": "IIT Bombay", "fees": "₹8-10 lakhs (4 yrs)", "rank": 1 },
+            { "name": "IIT Delhi", "fees": "₹8-10 lakhs (4 yrs)", "rank": 2 },
+            { "name": "IIT Madras", "fees": "₹8-10 lakhs (4 yrs)", "rank": 3 },
+            { "name": "BITS Pilani", "fees": "₹19-22 lakhs (4 yrs)", "rank": 4 },
+            { "name": "NIT Trichy", "fees": "₹5-8 lakhs (4 yrs)", "rank": 5 }
+          ]
+        }
+      },
+      {
+        "id": "education",
+        "title": "ENGINEERING EDUCATION",
+        "icon": "🎓",
+        "color": "#00C2A8",
+        "bgColor": "#E8FCF1",
+        "data": {
+          "duration": "4 years (B.Tech/BE)",
+          "education": {
+            "duration": "4 years (B.Tech/BE)",
+            "courseDuration": "4 years",
+            "totalCost": "₹5-25 lakhs",
+            "costNote": "(Government vs Private colleges)",
+            "specialization": [
+              { "name": "M.Tech", "duration": "2 years" },
+              { "name": "MBA", "duration": "2 years" }
+            ]
+          }
+        }
+      },
+      {
+        "id": "career",
+        "title": "CAREER OPPORTUNITIES",
+        "icon": "💼",
+        "color": "#4CAF50",
+        "bgColor": "#E8F5E9",
+        "data": {
+          "opportunities": [
+            { "role": "Software Engineer", "icon": "💻", "salary": "₹6-30 LPA" },
+            { "role": "Data Scientist", "icon": "📊", "salary": "₹8-40 LPA" },
+            { "role": "Product Manager", "icon": "🎯", "salary": "₹15-60 LPA" },
+            { "role": "Core Engineering", "icon": "⚙️", "salary": "₹5-25 LPA" },
+            { "role": "Entrepreneur/Startup", "icon": "🚀", "salary": "₹10 LPA - 10 Cr+" },
+            { "role": "Research & Development", "icon": "🔬", "salary": "₹8-35 LPA" }
+          ]
+        }
+      },
+      {
+        "id": "abroad",
+        "title": "ABROAD OPPORTUNITIES",
+        "icon": "🌍",
+        "color": "#2196F3",
+        "bgColor": "#E3F2FD",
+        "data": {
+          "abroad": [
+            { "country": "USA", "flag": "🇺🇸", "exam": "GRE/MS", "salary": "$80k-200k/year" },
+            { "country": "Germany", "flag": "🇩🇪", "exam": "Masters (Free)", "salary": "€45k-90k/year" },
+            { "country": "Canada", "flag": "🇨🇦", "exam": "GRE/MS", "salary": "CA$60k-130k/year" },
+            { "country": "UK", "flag": "🇬🇧", "exam": "Masters", "salary": "£35k-80k/year" },
+            { "country": "Singapore", "flag": "🇸🇬", "exam": "Masters", "salary": "S$50k-120k/year" }
+          ]
+        }
+      },
+      {
+        "id": "dream",
+        "title": "🎯 YOUR DREAM ACHIEVED! 🎉",
+        "icon": "🎉",
+        "color": "#FFD700",
+        "bgColor": "#FFF9E6",
+        "data": {
+          "dreamIcon": "👨‍💻",
+          "dreamTitle": "Engineer Dhanvanth",
+          "dreamSubtitle": "Building the Future with Technology 🚀",
+          "dreamQuote": "Engineers turn dreams into reality. Your innovation starts now!"
+        }
+      }
+    ]
+  },
+  "ias": {
+    "id": "ias",
+    "title": "IAS Officer",
+    "icon": "⚖️",
+    "subtitle": "Your Journey to Civil Services",
+    "color": "#FF8C00",
+    "steps": [
+      {
+        "id": "current",
+        "title": "YOU ARE HERE 📍",
+        "icon": "📍",
+        "color": "#3E68FF",
+        "bgColor": "#E8F0FF",
+        "data": {
+          "description": "Aspiring to serve the nation! Build strong general knowledge, current affairs, and analytical skills."
+        }
+      },
+      {
+        "id": "preparation",
+        "title": "PREPARATION PHASE",
+        "icon": "🎯",
+        "color": "#FFB800",
+        "bgColor": "#FFF9E6",
+        "data": {
+          "duration": "Grades 7-12 + Graduation • 9-10 years",
+          "subjects": [
+            { "name": "History & Polity", "importance": 3 },
+            { "name": "Geography & Economics", "importance": 3 },
+            { "name": "Current Affairs", "importance": 3 },
+            { "name": "English & Essay Writing", "importance": 3 }
+          ]
+        }
+      },
+      {
+        "id": "exams",
+        "title": "UPSC CIVIL SERVICES EXAM",
+        "icon": "📝",
+        "color": "#FF6B6B",
+        "bgColor": "#FFE8E8",
+        "data": {
+          "duration": "After Graduation (Age 21+)",
+          "exams": [
+            {
+              "name": "UPSC CSE",
+              "fullName": "Civil Services Examination",
+              "totalMarks": "2025 marks (Total)",
+              "requiredScore": "Top 1000 ranks",
+              "duration": "1 year process",
+              "subjects": "GS, Optional, Essay, Interview"
+            }
+          ]
+        }
+      },
+      {
+        "id": "education",
+        "title": "EDUCATION PATH",
+        "icon": "🎓",
+        "color": "#00C2A8",
+        "bgColor": "#E8FCF1",
+        "data": {
+          "duration": "Any Graduation + UPSC Prep",
+          "education": {
+            "duration": "3-4 years (Graduation)",
+            "courseDuration": "Any degree (BA/BSc/BCom/BTech)",
+            "totalCost": "₹50,000 - 5 lakhs",
+            "costNote": "(College fees vary)",
+            "specialization": [
+              { "name": "UPSC Preparation", "duration": "1-3 years" },
+              { "name": "Training at LBSNAA", "duration": "2 years" }
+            ]
+          }
+        }
+      },
+      {
+        "id": "career",
+        "title": "CAREER OPPORTUNITIES",
+        "icon": "💼",
+        "color": "#4CAF50",
+        "bgColor": "#E8F5E9",
+        "data": {
+          "opportunities": [
+            { "role": "IAS Officer", "icon": "⚖️", "salary": "₹56,100 - 2.5 Lakhs/month" },
+            { "role": "IPS Officer", "icon": "👮", "salary": "₹56,100 - 2.5 Lakhs/month" },
+            { "role": "IFS Officer", "icon": "🌐", "salary": "₹56,100 - 2.5 Lakhs/month" },
+            { "role": "District Collector", "icon": "🏛️", "salary": "₹1.5-2.5 Lakhs/month" },
+            { "role": "Secretary to Govt", "icon": "📋", "salary": "₹2-2.5 Lakhs/month" }
+          ]
+        }
+      },
+      {
+        "id": "dream",
+        "title": "🎯 YOUR DREAM ACHIEVED! 🎉",
+        "icon": "🎉",
+        "color": "#FFD700",
+        "bgColor": "#FFF9E6",
+        "data": {
+          "dreamIcon": "⚖️",
+          "dreamTitle": "IAS Officer Dhanvanth",
+          "dreamSubtitle": "Serving the Nation with Pride 🇮🇳",
+          "dreamQuote": "The best way to find yourself is to lose yourself in the service of others. - Gandhi"
+        }
+      }
+    ]
+  },
+  "iit": {
+    "id": "iit",
+    "title": "IIT Engineer",
+    "icon": "🏛️",
+    "subtitle": "Your Journey to IIT",
+    "color": "#9C27B0",
+    "steps": [
+      {
+        "id": "current",
+        "title": "YOU ARE HERE 📍",
+        "icon": "📍",
+        "color": "#3E68FF",
+        "bgColor": "#E8F0FF",
+        "data": {
+          "description": "Dream of joining India's premier institutes! Focus on Math, Physics, Chemistry from now."
+        }
+      },
+      {
+        "id": "preparation",
+        "title": "PREPARATION PHASE",
+        "icon": "🎯",
+        "color": "#FFB800",
+        "bgColor": "#FFF9E6",
+        "data": {
+          "duration": "Grades 7-12 • 6 years",
+          "subjects": [
+            { "name": "Mathematics", "importance": 3 },
+            { "name": "Physics", "importance": 3 },
+            { "name": "Chemistry", "importance": 3 },
+            { "name": "Problem Solving", "importance": 3 }
+          ]
+        }
+      },
+      {
+        "id": "exams",
+        "title": "JEE ADVANCED",
+        "icon": "📝",
+        "color": "#FF6B6B",
+        "bgColor": "#FFE8E8",
+        "data": {
+          "duration": "After Grade 12",
+          "exams": [
+            {
+              "name": "JEE Main",
+              "fullName": "Qualifying exam for JEE Advanced",
+              "totalMarks": "300 marks",
+              "requiredScore": "Top 2.5 lakh",
+              "duration": "3 hours",
+              "subjects": "PCM"
+            },
+            {
+              "name": "JEE Advanced",
+              "fullName": "IIT entrance exam",
+              "totalMarks": "306 marks",
+              "requiredScore": "Top 10,000 ranks",
+              "duration": "6 hours",
+              "subjects": "PCM (Advanced level)"
+            }
+          ]
+        }
+      },
+      {
+        "id": "colleges",
+        "title": "IIT COLLEGES",
+        "icon": "🏛️",
+        "color": "#9C27B0",
+        "bgColor": "#F3E5F5",
+        "data": {
+          "colleges": [
+            { "name": "IIT Bombay", "fees": "₹8-10 lakhs (4 yrs)", "rank": 1 },
+            { "name": "IIT Delhi", "fees": "₹8-10 lakhs (4 yrs)", "rank": 2 },
+            { "name": "IIT Madras", "fees": "₹8-10 lakhs (4 yrs)", "rank": 3 },
+            { "name": "IIT Kanpur", "fees": "₹8-10 lakhs (4 yrs)", "rank": 4 },
+            { "name": "IIT Kharagpur", "fees": "₹8-10 lakhs (4 yrs)", "rank": 5 }
+          ]
+        }
+      },
+      {
+        "id": "career",
+        "title": "CAREER OPPORTUNITIES",
+        "icon": "💼",
+        "color": "#4CAF50",
+        "bgColor": "#E8F5E9",
+        "data": {
+          "opportunities": [
+            { "role": "Tech Companies (FAANG)", "icon": "💻", "salary": "₹20-60 LPA" },
+            { "role": "Consulting (BCG, McKinsey)", "icon": "📊", "salary": "₹25-40 LPA" },
+            { "role": "Product Manager", "icon": "🎯", "salary": "₹18-50 LPA" },
+            { "role": "Startup Founder", "icon": "🚀", "salary": "₹10 LPA - 50 Cr+" },
+            { "role": "Core Engineering", "icon": "⚙️", "salary": "₹10-30 LPA" },
+            { "role": "Investment Banking", "icon": "💰", "salary": "₹15-40 LPA" }
+          ]
+        }
+      },
+      {
+        "id": "abroad",
+        "title": "ABROAD OPPORTUNITIES",
+        "icon": "🌍",
+        "color": "#2196F3",
+        "bgColor": "#E3F2FD",
+        "data": {
+          "abroad": [
+            { "country": "USA", "flag": "🇺🇸", "exam": "GRE/MS/MBA", "salary": "$100k-250k/year" },
+            { "country": "UK", "flag": "🇬🇧", "exam": "Masters", "salary": "£40k-90k/year" },
+            { "country": "Singapore", "flag": "🇸🇬", "exam": "Direct Job", "salary": "S$60k-150k/year" },
+            { "country": "Germany", "flag": "🇩🇪", "exam": "Masters (Free)", "salary": "€50k-100k/year" }
+          ]
+        }
+      },
+      {
+        "id": "dream",
+        "title": "🎯 YOUR DREAM ACHIEVED! 🎉",
+        "icon": "🎉",
+        "color": "#FFD700",
+        "bgColor": "#FFF9E6",
+        "data": {
+          "dreamIcon": "🏛️",
+          "dreamTitle": "IITian Dhanvanth",
+          "dreamSubtitle": "Excellence in Engineering 🎓",
+          "dreamQuote": "IIT tag opens doors, but your skills will keep them open!"
+        }
+      }
+    ]
+  },
+  "lawyer": {
+    "id": "lawyer",
+    "title": "Lawyer",
+    "icon": "🧑‍⚖️",
+    "subtitle": "Your Journey to Law Practice",
+    "color": "#795548",
+    "steps": [
+      {
+        "id": "current",
+        "title": "YOU ARE HERE 📍",
+        "icon": "📍",
+        "color": "#3E68FF",
+        "bgColor": "#E8F0FF",
+        "data": {
+          "description": "Justice and law fascinate you! Build strong reading, writing, and logical reasoning skills."
+        }
+      },
+      {
+        "id": "preparation",
+        "title": "PREPARATION PHASE",
+        "icon": "🎯",
+        "color": "#FFB800",
+        "bgColor": "#FFF9E6",
+        "data": {
+          "duration": "Grades 7-12 • 6 years",
+          "subjects": [
+            { "name": "English & Communication", "importance": 3 },
+            { "name": "General Knowledge", "importance": 3 },
+            { "name": "Logical Reasoning", "importance": 3 },
+            { "name": "Current Affairs", "importance": 2 }
+          ]
+        }
+      },
+      {
+        "id": "exams",
+        "title": "LAW ENTRANCE EXAMS",
+        "icon": "📝",
+        "color": "#FF6B6B",
+        "bgColor": "#FFE8E8",
+        "data": {
+          "duration": "After Grade 12 or Graduation",
+          "exams": [
+            {
+              "name": "CLAT",
+              "fullName": "Common Law Admission Test",
+              "totalMarks": "150 marks",
+              "requiredScore": "Top 2000 ranks",
+              "duration": "2 hours",
+              "subjects": "English, GK, Legal, Reasoning, Maths"
+            },
+            {
+              "name": "AILET",
+              "fullName": "All India Law Entrance Test (NLU Delhi)",
+              "totalMarks": "150 marks",
+              "requiredScore": "Top 100 ranks",
+              "duration": "90 minutes",
+              "subjects": "English, GK, Legal, Reasoning, Maths"
+            }
+          ]
+        }
+      },
+      {
+        "id": "colleges",
+        "title": "TOP LAW COLLEGES",
+        "icon": "🏛️",
+        "color": "#9C27B0",
+        "bgColor": "#F3E5F5",
+        "data": {
+          "colleges": [
+            { "name": "NLSIU Bangalore", "fees": "₹2.5 lakhs/year", "rank": 1 },
+            { "name": "NALSAR Hyderabad", "fees": "₹2 lakhs/year", "rank": 2 },
+            { "name": "NLU Delhi", "fees": "₹2.3 lakhs/year", "rank": 3 },
+            { "name": "NLIU Bhopal", "fees": "₹1.8 lakhs/year", "rank": 4 },
+            { "name": "GNLU Gandhinagar", "fees": "₹2 lakhs/year", "rank": 5 }
+          ]
+        }
+      },
+      {
+        "id": "education",
+        "title": "LAW EDUCATION",
+        "icon": "🎓",
+        "color": "#00C2A8",
+        "bgColor": "#E8FCF1",
+        "data": {
+          "duration": "5 years (BA LLB) or 3 years (LLB)",
+          "education": {
+            "duration": "5 years (Integrated) or 3 years (After Graduation)",
+            "courseDuration": "5 years BA LLB / 3 years LLB",
+            "totalCost": "₹5-15 lakhs",
+            "costNote": "(NLU vs Private colleges)",
+            "specialization": [
+              { "name": "LLM (Masters)", "duration": "1-2 years" },
+              { "name": "Bar Exam", "duration": "AIBE certification" }
+            ]
+          }
+        }
+      },
+      {
+        "id": "career",
+        "title": "CAREER OPPORTUNITIES",
+        "icon": "💼",
+        "color": "#4CAF50",
+        "bgColor": "#E8F5E9",
+        "data": {
+          "opportunities": [
+            { "role": "Corporate Lawyer", "icon": "🏢", "salary": "₹6-40 LPA" },
+            { "role": "Litigation Lawyer", "icon": "⚖️", "salary": "₹5-50 LPA" },
+            { "role": "Legal Advisor", "icon": "📋", "salary": "₹8-30 LPA" },
+            { "role": "Judge (After experience)", "icon": "👨‍⚖️", "salary": "₹80k-2.5L/month" },
+            { "role": "Law Firm Partner", "icon": "🏛️", "salary": "₹30 LPA - 5 Cr+" },
+            { "role": "Legal Consultant", "icon": "💼", "salary": "₹10-60 LPA" }
+          ]
+        }
+      },
+      {
+        "id": "abroad",
+        "title": "ABROAD OPPORTUNITIES",
+        "icon": "🌍",
+        "color": "#2196F3",
+        "bgColor": "#E3F2FD",
+        "data": {
+          "abroad": [
+            { "country": "USA", "flag": "🇺🇸", "exam": "LLM/Bar Exam", "salary": "$80k-300k/year" },
+            { "country": "UK", "flag": "🇬🇧", "exam": "LLM/QLTS", "salary": "£40k-150k/year" },
+            { "country": "Canada", "flag": "🇨🇦", "exam": "LLM/NCA", "salary": "CA$60k-200k/year" },
+            { "country": "Singapore", "flag": "🇸🇬", "exam": "Bar Exam", "salary": "S$50k-180k/year" }
+          ]
+        }
+      },
+      {
+        "id": "dream",
+        "title": "🎯 YOUR DREAM ACHIEVED! 🎉",
+        "icon": "🎉",
+        "color": "#FFD700",
+        "bgColor": "#FFF9E6",
+        "data": {
+          "dreamIcon": "🧑‍⚖️",
+          "dreamTitle": "Advocate Dhanvanth",
+          "dreamSubtitle": "Fighting for Justice ⚖️",
+          "dreamQuote": "Injustice anywhere is a threat to justice everywhere. Your fight begins now!"
+        }
+      }
+    ]
+  },
+  "scientist": {
+    "id": "scientist",
+    "title": "Scientist",
+    "icon": "🔬",
+    "subtitle": "Your Journey to Scientific Research",
+    "color": "#00C2A8",
+    "steps": [
+      {
+        "id": "current",
+        "title": "YOU ARE HERE 📍",
+        "icon": "📍",
+        "color": "#3E68FF",
+        "bgColor": "#E8F0FF",
+        "data": {
+          "description": "Curious about how things work? Perfect! Scientists discover new things. Build strong science skills."
+        }
+      },
+      {
+        "id": "preparation",
+        "title": "PREPARATION PHASE",
+        "icon": "🎯",
+        "color": "#FFB800",
+        "bgColor": "#FFF9E6",
+        "data": {
+          "duration": "Grades 7-12 • 6 years",
+          "subjects": [
+            { "name": "Physics", "importance": 3 },
+            { "name": "Chemistry", "importance": 3 },
+            { "name": "Biology", "importance": 3 },
+            { "name": "Mathematics", "importance": 3 }
+          ]
+        }
+      },
+      {
+        "id": "education",
+        "title": "SCIENCE EDUCATION",
+        "icon": "🎓",
+        "color": "#00C2A8",
+        "bgColor": "#E8FCF1",
+        "data": {
+          "duration": "BSc + MSc + PhD • 10-12 years",
+          "education": {
+            "duration": "3 years BSc + 2 years MSc + 4-5 years PhD",
+            "courseDuration": "9-10 years total",
+            "totalCost": "₹5-20 lakhs",
+            "costNote": "(Many get scholarships for research)",
+            "specialization": [
+              { "name": "MSc (Masters)", "duration": "2 years" },
+              { "name": "PhD (Research)", "duration": "4-5 years" },
+              { "name": "Post-Doc", "duration": "2-3 years" }
+            ]
+          }
+        }
+      },
+      {
+        "id": "career",
+        "title": "CAREER OPPORTUNITIES",
+        "icon": "💼",
+        "color": "#4CAF50",
+        "bgColor": "#E8F5E9",
+        "data": {
+          "opportunities": [
+            { "role": "ISRO Scientist", "icon": "🚀", "salary": "₹56k-2L/month" },
+            { "role": "DRDO Scientist", "icon": "⚙️", "salary": "₹56k-2L/month" },
+            { "role": "CSIR Scientist", "icon": "🔬", "salary": "₹50k-1.8L/month" },
+            { "role": "Professor/Researcher", "icon": "👨‍🏫", "salary": "₹60k-2L/month" },
+            { "role": "Private R&D", "icon": "🏢", "salary": "₹8-40 LPA" },
+            { "role": "Data Scientist", "icon": "📊", "salary": "₹10-50 LPA" }
+          ]
+        }
+      },
+      {
+        "id": "abroad",
+        "title": "ABROAD OPPORTUNITIES",
+        "icon": "🌍",
+        "color": "#2196F3",
+        "bgColor": "#E3F2FD",
+        "data": {
+          "abroad": [
+            { "country": "USA", "flag": "🇺🇸", "exam": "PhD/Post-Doc", "salary": "$60k-150k/year" },
+            { "country": "UK", "flag": "🇬🇧", "exam": "PhD/Research", "salary": "£30k-80k/year" },
+            { "country": "Germany", "flag": "🇩🇪", "exam": "PhD (Free)", "salary": "€40k-75k/year" },
+            { "country": "Switzerland", "flag": "🇨🇭", "exam": "PhD/Research", "salary": "CHF 50k-90k/year" }
+          ]
+        }
+      },
+      {
+        "id": "dream",
+        "title": "🎯 YOUR DREAM ACHIEVED! 🎉",
+        "icon": "🎉",
+        "color": "#FFD700",
+        "bgColor": "#FFF9E6",
+        "data": {
+          "dreamIcon": "🔬",
+          "dreamTitle": "Scientist Dhanvanth",
+          "dreamSubtitle": "Discovering the Unknown 🌟",
+          "dreamQuote": "Science is not only a disciple of reason but one of romance and passion!"
+        }
+      }
+    ]
+  },
+  "food-scientist": {
+    "id": "food-scientist",
+    "title": "Food Scientist",
+    "icon": "🧪",
+    "subtitle": "Your Journey to Food Technology",
+    "color": "#4CAF50",
+    "steps": [
+      {
+        "id": "current",
+        "title": "YOU ARE HERE 📍",
+        "icon": "📍",
+        "color": "#3E68FF",
+        "bgColor": "#E8F0FF",
+        "data": {
+          "description": "Love food and science? Food technology is perfect! You'll work on food safety, nutrition, and innovation."
+        }
+      },
+      {
+        "id": "preparation",
+        "title": "PREPARATION PHASE",
+        "icon": "🎯",
+        "color": "#FFB800",
+        "bgColor": "#FFF9E6",
+        "data": {
+          "duration": "Grades 7-12 • 6 years",
+          "subjects": [
+            { "name": "Chemistry", "importance": 3 },
+            { "name": "Biology", "importance": 3 },
+            { "name": "Physics", "importance": 2 },
+            { "name": "Mathematics", "importance": 2 }
+          ]
+        }
+      },
+      {
+        "id": "colleges",
+        "title": "TOP FOOD TECH COLLEGES",
+        "icon": "🏛️",
+        "color": "#9C27B0",
+        "bgColor": "#F3E5F5",
+        "data": {
+          "colleges": [
+            { "name": "NIFTEM Kundli", "fees": "₹1.5 lakhs/year", "rank": 1 },
+            { "name": "ICT Mumbai (UDCT)", "fees": "₹75k/year", "rank": 2 },
+            { "name": "CSIR-CFTRI Mysore", "fees": "₹50k/year", "rank": 3 },
+            { "name": "AU College of Food Tech", "fees": "₹30k/year", "rank": 4 },
+            { "name": "PAU Ludhiana", "fees": "₹40k/year", "rank": 5 }
+          ]
+        }
+      },
+      {
+        "id": "education",
+        "title": "FOOD TECH EDUCATION",
+        "icon": "🎓",
+        "color": "#00C2A8",
+        "bgColor": "#E8FCF1",
+        "data": {
+          "duration": "4 years (B.Tech Food Technology)",
+          "education": {
+            "duration": "4 years BTech/BSc + 2 years MTech (optional)",
+            "courseDuration": "4 years",
+            "totalCost": "₹2-8 lakhs",
+            "costNote": "(Government colleges are affordable)",
+            "specialization": [
+              { "name": "MTech Food Tech", "duration": "2 years" },
+              { "name": "PhD Research", "duration": "3-5 years" }
+            ]
+          }
+        }
+      },
+      {
+        "id": "career",
+        "title": "CAREER OPPORTUNITIES",
+        "icon": "💼",
+        "color": "#4CAF50",
+        "bgColor": "#E8F5E9",
+        "data": {
+          "opportunities": [
+            { "role": "Quality Control Manager", "icon": "✅", "salary": "₹4-15 LPA" },
+            { "role": "Food Safety Officer", "icon": "🛡️", "salary": "₹3-10 LPA" },
+            { "role": "Product Development", "icon": "🧪", "salary": "₹5-18 LPA" },
+            { "role": "R&D Scientist", "icon": "🔬", "salary": "₹6-20 LPA" },
+            { "role": "Nutritionist", "icon": "🥗", "salary": "₹3-12 LPA" },
+            { "role": "Food Entrepreneur", "icon": "🏢", "salary": "₹10 LPA - 1 Cr+" }
+          ]
+        }
+      },
+      {
+        "id": "dream",
+        "title": "🎯 YOUR DREAM ACHIEVED! 🎉",
+        "icon": "🎉",
+        "color": "#FFD700",
+        "bgColor": "#FFF9E6",
+        "data": {
+          "dreamIcon": "🧪",
+          "dreamTitle": "Food Scientist Dhanvanth",
+          "dreamSubtitle": "Innovating Food for Tomorrow 🌾",
+          "dreamQuote": "Food is not just fuel, it's information. Your innovations will feed the world!"
+        }
+      }
+    ]
+  },
+  "astronaut": {
+    "id": "astronaut",
+    "title": "Astronaut",
+    "icon": "🚀",
+    "subtitle": "Your Journey to Space",
+    "color": "#2196F3",
+    "steps": [
+      {
+        "id": "current",
+        "title": "YOU ARE HERE 📍",
+        "icon": "📍",
+        "color": "#3E68FF",
+        "bgColor": "#E8F0FF",
+        "data": {
+          "description": "Dream of touching the stars? Becoming an astronaut requires excellence in science, fitness, and determination!"
+        }
+      },
+      {
+        "id": "preparation",
+        "title": "PREPARATION PHASE",
+        "icon": "🎯",
+        "color": "#FFB800",
+        "bgColor": "#FFF9E6",
+        "data": {
+          "duration": "Grades 7-12 • 6 years",
+          "subjects": [
+            { "name": "Physics", "importance": 3 },
+            { "name": "Mathematics", "importance": 3 },
+            { "name": "Chemistry", "importance": 3 },
+            { "name": "Physical Fitness", "importance": 3 }
+          ]
+        }
+      },
+      {
+        "id": "education",
+        "title": "EDUCATION & TRAINING",
+        "icon": "🎓",
+        "color": "#00C2A8",
+        "bgColor": "#E8FCF1",
+        "data": {
+          "duration": "Engineering/Science Degree + IAF Training",
+          "education": {
+            "duration": "4 years BTech + 10-15 years IAF service",
+            "courseDuration": "Bachelor's in Engineering/Science",
+            "totalCost": "₹5-15 lakhs (Education)",
+            "costNote": "(ISRO/IAF training is provided)",
+            "specialization": [
+              { "name": "IAF Pilot Training", "duration": "3-4 years" },
+              { "name": "Test Pilot School", "duration": "1-2 years" },
+              { "name": "Astronaut Training", "duration": "2-3 years" }
+            ]
+          }
+        }
+      },
+      {
+        "id": "career",
+        "title": "CAREER PATH",
+        "icon": "💼",
+        "color": "#4CAF50",
+        "bgColor": "#E8F5E9",
+        "data": {
+          "opportunities": [
+            { "role": "Indian Air Force Pilot", "icon": "✈️", "salary": "₹80k-2L/month" },
+            { "role": "Test Pilot", "icon": "🛩️", "salary": "₹1-2L/month" },
+            { "role": "ISRO Astronaut", "icon": "🚀", "salary": "₹1-2.5L/month" },
+            { "role": "Space Research", "icon": "🔬", "salary": "₹80k-2L/month" },
+            { "role": "Aerospace Engineer", "icon": "⚙️", "salary": "₹8-30 LPA" }
+          ]
+        }
+      },
+      {
+        "id": "abroad",
+        "title": "INTERNATIONAL SPACE AGENCIES",
+        "icon": "🌍",
+        "color": "#2196F3",
+        "bgColor": "#E3F2FD",
+        "data": {
+          "abroad": [
+            { "country": "USA", "flag": "🇺🇸", "exam": "NASA Astronaut", "salary": "$66k-161k/year" },
+            { "country": "Russia", "flag": "🇷🇺", "exam": "Roscosmos", "salary": "$60k-120k/year" },
+            { "country": "Europe", "flag": "🇪🇺", "exam": "ESA Astronaut", "salary": "€60k-90k/year" },
+            { "country": "Japan", "flag": "🇯🇵", "exam": "JAXA Astronaut", "salary": "¥8M-12M/year" }
+          ]
+        }
+      },
+      {
+        "id": "dream",
+        "title": "🎯 YOUR DREAM ACHIEVED! 🎉",
+        "icon": "🎉",
+        "color": "#FFD700",
+        "bgColor": "#FFF9E6",
+        "data": {
+          "dreamIcon": "🚀",
+          "dreamTitle": "Astronaut Dhanvanth",
+          "dreamSubtitle": "Exploring the Final Frontier 🌌",
+          "dreamQuote": "The sky is not the limit, it's just the beginning. Reach for the stars!"
+        }
+      }
+    ]
+  }
+}
